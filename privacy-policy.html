@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- SEO Meta Tags -->
+    <title>Privacy & Refund Policy | BJ Media Works</title>
+    <meta name="description"
+        content="Privacy Policy and Refund Policy for BJ Media Works. Learn how we handle your data and our cancellation terms for wedding photography and cinematic services.">
+    <meta name="robots" content="noindex, follow">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Tailwind Config -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            black: '#050505',
+                            dark: '#0f0f0f',
+                            gold: '#fbbf24', // bj-gold
+                            amber: '#d97706',
+                            muted: '#9ca3af'
+                        }
+                    },
+                    fontFamily: {
+                        display: ['"Playfair Display"', 'serif'],
+                        sans: ['"Inter"', 'sans-serif'],
+                    },
+                    backgroundImage: {
+                        'grain': "url('data:image/svg+xml,%3Csvg viewBox=%220 0 200 200%22 xmlns=%22http://www.w3.org/2000/svg%22%3E%3Cfilter id=%22noiseFilter%22%3E%3CfeTurbulence type=%22fractalNoise%22 baseFrequency=%220.8%22 numOctaves=%223%22 stitchTiles=%22stitch%22/%3E%3C/filter%3E%3Crect width=%22100%25%22 height=%22100%25%22 filter=%22url(%23noiseFilter)%22 opacity=%220.07%22/%3E%3C/svg%3E')",
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        html,
+        body {
+            margin: 0;
+            padding: 0;
+            width: 100%;
+            height: 100%;
+            background: #050505;
+            color: white;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        #mobile-menu {
+            transition: transform 0.3s ease-in-out;
+        }
+
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+
+        ::-webkit-scrollbar-track {
+            background: #0f0f0f;
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background: #333;
+            border-radius: 4px;
+        }
+
+        ::-webkit-scrollbar-thumb:hover {
+            background: #555;
+        }
+
+        .text-gradient-gold {
+            background: linear-gradient(to right, #fbbf24, #d97706);
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+    </style>
+</head>
+
+<body class="bg-brand-black text-gray-300 font-sans">
+
+    <!-- Header -->
+    <nav
+        class="fixed top-0 left-0 w-full p-4 md:p-6 flex justify-between items-center z-[100] text-white transition-all duration-300 backdrop-blur-md bg-black/60 border-b border-white/5">
+        <a href="index.html" class="flex items-center gap-3">
+            <img src="logo.png" alt="BJ" class="h-8 md:h-10 opacity-90" />
+            <div class="flex flex-col">
+                <span class="font-display font-bold text-xs md:text-sm uppercase tracking-wider">BJ Media Works</span>
+            </div>
+        </a>
+
+        <!-- Desktop Menu -->
+        <div class="hidden md:flex gap-8 font-sans text-xs tracking-[0.2em] font-medium">
+            <a href="index.html#home" class="hover:text-brand-gold transition-colors">HOME</a>
+            <a href="index.html#services" class="hover:text-brand-gold transition-colors">SERVICES</a>
+            <a href="index.html#pricing" class="hover:text-brand-gold transition-colors">PRICING</a>
+            <a href="index.html#gallery" class="hover:text-brand-gold transition-colors">PORTFOLIO</a>
+            <a href="index.html#contact" class="hover:text-brand-gold transition-colors">CONTACT</a>
+        </div>
+
+        <!-- Mobile Hamburger -->
+        <button id="mobile-menu-btn" class="md:hidden text-white p-2">
+            <i class="fa-solid fa-bars text-2xl"></i>
+        </button>
+    </nav>
+
+    <!-- Mobile Menu Overlay -->
+    <div id="mobile-menu"
+        class="fixed inset-0 bg-brand-black z-[200] flex flex-col justify-center items-center transform translate-x-full">
+        <button id="close-menu-btn"
+            class="absolute top-8 right-8 text-white p-2 hover:text-brand-gold transition-colors">
+            <i class="fa-solid fa-xmark text-3xl"></i>
+        </button>
+
+        <nav class="flex flex-col gap-8 text-center">
+            <a href="index.html#home"
+                class="mobile-link font-display text-4xl text-white hover:text-brand-gold transition-colors italic">Home</a>
+            <a href="index.html#services"
+                class="mobile-link font-display text-4xl text-white hover:text-brand-gold transition-colors italic">Services</a>
+            <a href="index.html#pricing"
+                class="mobile-link font-display text-4xl text-white hover:text-brand-gold transition-colors italic">Pricing</a>
+            <a href="index.html#gallery"
+                class="mobile-link font-display text-4xl text-white hover:text-brand-gold transition-colors italic">Portfolio</a>
+            <a href="index.html#contact"
+                class="mobile-link font-display text-4xl text-white hover:text-brand-gold transition-colors italic">Contact</a>
+        </nav>
+
+        <div class="absolute bottom-12 text-center">
+            <div class="text-brand-gold text-xs font-bold uppercase tracking-[0.25em] mb-2">Follow Us</div>
+            <div class="flex gap-6 text-gray-400 justify-center">
+                <a href="#" class="hover:text-brand-gold text-xl"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#" class="hover:text-brand-gold text-xl"><i class="fa-brands fa-facebook-f"></i></a>
+                <a href="#" class="hover:text-brand-gold text-xl"><i class="fa-brands fa-youtube"></i></a>
+            </div>
+        </div>
+    </div>
+
+    <main class="pt-32 pb-20 px-6 max-w-4xl mx-auto min-h-screen">
+
+        <header class="mb-16">
+            <span class="text-brand-gold text-xs font-bold uppercase tracking-[0.25em] mb-2 block">Legal</span>
+            <h1 class="font-display text-4xl md:text-6xl text-white mb-6">Privacy & Refund Policy</h1>
+            <p class="text-gray-400">Last Updated: January 2025</p>
+        </header>
+
+        <section class="mb-12">
+            <h2 class="font-display text-2xl text-white mb-4 border-l-4 border-brand-gold pl-4">Privacy Policy</h2>
+            <div class="space-y-4 leading-relaxed text-sm md:text-base">
+                <p>At <strong>BJ Media Works</strong>, we are committed to protecting your privacy. This policy outlines
+                    how we collect, use, and safeguard your personal information when you visit our website or use our
+                    services.</p>
+
+                <h3 class="font-bold text-white mt-6 mb-2">1. Information We Collect</h3>
+                <p>We collect information you voluntarily provide to us, such as your name, phone number, email address,
+                    and event details when you fill out our contact form or inquire about our services. We may also
+                    collect non-personal data through cookies to improve user experience.</p>
+
+                <h3 class="font-bold text-white mt-6 mb-2">2. How We Use Your Information</h3>
+                <p>We use your information solely to:</p>
+                <ul class="list-disc list-inside pl-4 space-y-1">
+                    <li>Respond to your inquiries and provide quotes.</li>
+                    <li>Plan and execute specific photography/videography services.</li>
+                    <li>Deliver your final photos and videos.</li>
+                    <li>Improve our website and service offerings.</li>
+                </ul>
+
+                <h3 class="font-bold text-white mt-6 mb-2">3. Media Rights & Usage</h3>
+                <p>As standard in the photography industry, BJ Media Works retains the copyright to all images and
+                    videos created. We reserve the right to use selected images/videos for our portfolio, social media,
+                    and marketing purposes unless a specific non-disclosure agreement (NDA) is signed prior to the
+                    event.</p>
+
+                <h3 class="font-bold text-white mt-6 mb-2">4. Data Security</h3>
+                <p>We implement appropriate security measures to protect your personal information. We do not sell,
+                    trade, or otherwise transfer your personally identifiable information to outside parties.</p>
+            </div>
+        </section>
+
+        <div class="w-full h-px bg-white/10 my-12"></div>
+
+        <section class="mb-12">
+            <h2 class="font-display text-2xl text-white mb-4 border-l-4 border-brand-gold pl-4">Refund & Cancellation
+                Policy</h2>
+            <div class="space-y-4 leading-relaxed text-sm md:text-base">
+                <p>We strive to provide exceptional service. However, we understand that plans can change. Our refund
+                    and cancellation terms are as follows:</p>
+
+                <h3 class="font-bold text-white mt-6 mb-2">1. Booking & Advance Payment</h3>
+                <p>To secure a date, a non-refundable advance payment (typically 20-30% of the total package value) is
+                    required. This retainer books our crew for your specific dates, turning away other potential
+                    inquiries.</p>
+
+                <h3 class="font-bold text-white mt-6 mb-2">2. Cancellation by Client</h3>
+                <ul class="list-disc list-inside pl-4 space-y-1">
+                    <li><strong>More than 30 days before the event:</strong> The advance payment is non-refundable but
+                        may be transferable to a future date within 6 months, subject to availability.</li>
+                    <li><strong>Less than 30 days before the event:</strong> The advance payment is non-refundable and
+                        non-transferable, as it is unlikely we can re-book the dates on short notice.</li>
+                </ul>
+
+                <h3 class="font-bold text-white mt-6 mb-2">3. Cancellation by BJ Media Works</h3>
+                <p>In the extremely rare event that we must cancel due to unforeseen circumstances (e.g., severe
+                    illness, equipment failure, force majeure), we will provide a full refund of all monies paid,
+                    including the advance. We will also facilitate finding a replacement photographer of similar
+                    caliber.</p>
+
+                <h3 class="font-bold text-white mt-6 mb-2">4. Deliverables & Satisfaction</h3>
+                <p>Due to the artistic nature of our work, refunds are not provided based on style preferences once
+                    services have been rendered. We encourage clients to review our portfolio thoroughly before booking.
+                    If there are technical issues with the files delivered, we will rectify them immediately.</p>
+            </div>
+        </section>
+
+        <footer
+            class="mt-20 pt-8 border-t border-white/5 text-center text-xs text-gray-500 uppercase tracking-widest flex flex-col justify-center items-center gap-2">
+            <p>&copy; 2025 BJ Media Works. All rights reserved.</p>
+            <p>Developed by <a href="#" class="text-brand-gold hover:text-white transition-colors">Vishal Marati</a></p>
+        </footer>
+
+    </main>
+
+    <script>
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const closeMenuBtn = document.getElementById('close-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const mobileLinks = document.querySelectorAll('.mobile-link');
+
+        function toggleMenu() {
+            mobileMenu.classList.toggle('translate-x-full');
+            // Prevent body scroll when menu is open
+            document.body.style.overflow = mobileMenu.classList.contains('translate-x-full') ? 'auto' : 'hidden';
+        }
+
+        mobileMenuBtn.addEventListener('click', toggleMenu);
+        closeMenuBtn.addEventListener('click', toggleMenu);
+
+        mobileLinks.forEach(link => {
+            link.addEventListener('click', toggleMenu);
+        });
+    </script>
+</body>
+
+</html>
