@@ -4,6 +4,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="Content-Security-Policy"
+        content="default-src 'self' https:; script-src 'self' 'unsafe-inline' https://unpkg.com https://cdn.tailwindcss.com https://cdn.jsdelivr.net; img-src 'self' https: data:; style-src 'self' 'unsafe-inline' https://cdnjs.cloudflare.com https://fonts.googleapis.com; font-src 'self' https://cdnjs.cloudflare.com https://fonts.gstatic.com;">
 
     <!-- SEO Meta Tags -->
     <title>Privacy & Refund Policy | BJ Media Works</title>
@@ -93,6 +95,44 @@
 </head>
 
 <body class="bg-brand-black text-gray-300 font-sans">
+    <!-- Preloader -->
+    <div id="preloader"
+        style="position: fixed; top: 0; left: 0; width: 100%; height: 100%; background-color: #050505; z-index: 99999; display: flex; justify-content: center; align-items: center; transition: opacity 0.5s ease; pointer-events: auto;">
+        <img src="logo.png" alt="Loading..."
+            style="width: 150px; opacity: 0.8; animation: pulse 2s infinite ease-in-out;" />
+    </div>
+    <style>
+        @keyframes pulse {
+            0% {
+                opacity: 0.6;
+                transform: scale(0.95);
+            }
+
+            50% {
+                opacity: 1;
+                transform: scale(1);
+            }
+
+            100% {
+                opacity: 0.6;
+                transform: scale(0.95);
+            }
+        }
+    </style>
+    <script>
+        window.addEventListener('load', function () {
+            setTimeout(function () {
+                var preloader = document.getElementById('preloader');
+                if (preloader) {
+                    preloader.style.opacity = '0';
+                    preloader.style.pointerEvents = 'none';
+                    setTimeout(function () {
+                        preloader.style.display = 'none';
+                    }, 500);
+                }
+            }, 100); // Slightly faster on privacy policy? Keeping 1000ms + 500ms fade for consistency, maybe 1500 same as others relative to load.
+        });
+    </script>
 
     <!-- Header -->
     <nav

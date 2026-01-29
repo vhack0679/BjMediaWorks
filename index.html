@@ -190,6 +190,44 @@
 </head>
 
 <body>
+    <!-- Preloader -->
+    <div id="preloader"
+        style="position: fixed; top: 0; left: 0; width: 100%; height: 100%; background-color: #050505; z-index: 99999; display: flex; justify-content: center; align-items: center; transition: opacity 0.5s ease; pointer-events: auto;">
+        <img src="logo.png" alt="Loading..."
+            style="width: 150px; opacity: 0.8; animation: pulse 2s infinite ease-in-out;" />
+    </div>
+    <style>
+        @keyframes pulse {
+            0% {
+                opacity: 0.6;
+                transform: scale(0.95);
+            }
+
+            50% {
+                opacity: 1;
+                transform: scale(1);
+            }
+
+            100% {
+                opacity: 0.6;
+                transform: scale(0.95);
+            }
+        }
+    </style>
+    <script>
+        window.addEventListener('load', function () {
+            setTimeout(function () {
+                var preloader = document.getElementById('preloader');
+                if (preloader) {
+                    preloader.style.opacity = '0';
+                    preloader.style.pointerEvents = 'none';
+                    setTimeout(function () {
+                        preloader.style.display = 'none';
+                    }, 500);
+                }
+            }, 100);
+        });
+    </script>
     <div id="root"></div>
 
     <script type="text/babel">
@@ -211,28 +249,32 @@
                 description: "Full-day cinematic coverage. We capture the soul of your wedding, from Haldi chaos to tearful Bidaai in Hyderabad and across Telangana.",
                 tag: "Signature",
                 image: "https://images.pexels.com/photos/1721944/pexels-photo-1721944.jpeg?auto=compress&cs=tinysrgb&w=1200",
-                alt: "Cinematic Wedding Photography in Hyderabad"
+                alt: "Cinematic Wedding Photography in Hyderabad",
+                link: "cinematic-weddings.html"
             },
             {
                 title: "Pre-Wedding Tales",
                 description: "Story-driven couple shoots in exotic locations. Styling, direction, and golden hour magic included for couples in Andhra & Telangana.",
                 tag: "Trending",
                 image: "https://images.pexels.com/photos/1444449/pexels-photo-1444449.jpeg?auto=compress&cs=tinysrgb&w=1200",
-                alt: "Pre-Wedding Shoot Photographers Warangal"
+                alt: "Pre-Wedding Shoot Photographers Warangal",
+                link: "pre-wedding-tales.html"
             },
             {
                 title: "Baby & Kids",
                 description: "Freezing the fleeting innocence of childhood. Soft lighting, creative themes, and endless patience.",
                 tag: "Creative",
                 image: "https://images.pexels.com/photos/1442009/pexels-photo-1442009.jpeg?auto=compress&cs=tinysrgb&w=1200",
-                alt: "Baby Photography Services Hyderabad"
+                alt: "Baby Photography Services Hyderabad",
+                link: "baby-kids.html"
             },
             {
                 title: "Events & Live",
                 description: "Multi-camera setups for Sangeets, Corporates, and Birthdays in Warangal & Hyderabad. Live mixing and drone coverage.",
                 tag: "Pro",
                 image: "https://images.pexels.com/photos/2306279/pexels-photo-2306279.jpeg?auto=compress&cs=tinysrgb&w=1200",
-                alt: "Corporate Event Photography Telangana"
+                alt: "Corporate Event Photography Telangana",
+                link: "events-live.html"
             },
         ];
 
@@ -538,7 +580,7 @@
                                         <div className="absolute top-3 right-3 z-20 bg-black/60 backdrop-blur-md px-3 py-1 text-[10px] font-bold uppercase tracking-wider text-white rounded-md border border-white/10">
                                             {item.tag}
                                         </div>
-                                        <img src={item.image} alt={item.alt} className="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-1000 ease-out grayscale group-hover:grayscale-0 md:grayscale-0" />
+                                        <img src={item.image} alt={item.alt} className="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-1000 ease-out" />
 
                                         {/* Mobile Only Overlay Gradient for Better Readability if needed, or keep clean */}
 
@@ -559,10 +601,10 @@
                                         </p>
 
                                         {/* Explore CTA */}
-                                        <div className="mt-auto pt-4 flex items-center gap-2 text-brand-gold text-[10px] font-bold uppercase tracking-widest group-hover:gap-3 transition-all">
+                                        <a href={item.link} className="mt-auto pt-4 flex items-center gap-2 text-brand-gold text-[10px] font-bold uppercase tracking-widest group-hover:gap-3 transition-all">
                                             <span>Explore</span>
                                             <i className="fa-solid fa-arrow-right"></i>
-                                        </div>
+                                        </a>
                                     </div>
                                 </motion.div>
                             ))}
@@ -595,7 +637,7 @@
                                 <div key={i} className="shrink-0 w-[70vw] md:w-[40vw] aspect-[3/4] md:aspect-video bg-zinc-900 relative group overflow-hidden hover-target rounded-sm">
                                     <img
                                         src={src}
-                                        className="w-full h-full object-cover opacity-80 group-hover:opacity-100 transition-all duration-700 hover:scale-105 grayscale hover:grayscale-0"
+                                        className="w-full h-full object-cover opacity-80 group-hover:opacity-100 transition-all duration-700 hover:scale-105"
                                     />
                                     <div className="absolute inset-0 border border-white/10 pointer-events-none"></div>
                                 </div>
@@ -677,16 +719,51 @@
         };
 
         const PricingSection = () => {
+            const scrollContainerRef = useRef(null);
+
+            const scroll = (direction) => {
+                if (scrollContainerRef.current) {
+                    const scrollAmount = window.innerWidth * 0.85; // Scroll one card width
+                    scrollContainerRef.current.scrollBy({
+                        left: direction === 'left' ? -scrollAmount : scrollAmount,
+                        behavior: 'smooth'
+                    });
+                }
+            };
+
             return (
                 <section id="pricing" className="py-20 md:py-32 bg-brand-black px-4 md:px-6 relative z-20 border-t border-white/5">
-                    <div className="max-w-7xl mx-auto">
-                        <div className="text-center mb-20">
+                    <div className="max-w-7xl mx-auto relative group"> {/* Group for arrow hover visibility if needed */}
+                        <div className="text-center mb-12 md:mb-20">
                             <span className="text-brand-gold text-xs font-bold uppercase tracking-[0.25em]">Invest In Memories</span>
                             <h2 className="font-display text-4xl md:text-6xl text-white mt-4">Transparent <span className="italic text-gray-500">Pricing</span></h2>
                             <p className="text-gray-400 mt-4 text-sm max-w-lg mx-auto">Choose the package that best fits your celebration. No hidden costs, just pure art.</p>
                         </div>
 
-                        <div className="grid lg:grid-cols-3 gap-8 items-start">
+                        {/* Mobile Navigation Arrows */}
+                        <div className="md:hidden absolute top-[60%] -translate-y-1/2 left-0 right-0 flex justify-between px-2 pointer-events-none z-30">
+                            <button
+                                onClick={() => scroll('left')}
+                                className="pointer-events-auto w-10 h-10 rounded-full bg-black/60 backdrop-blur-md border border-white/10 flex items-center justify-center text-white active:scale-95 transition-all shadow-lg"
+                                aria-label="Previous Package"
+                            >
+                                <i className="fa-solid fa-chevron-left"></i>
+                            </button>
+                            <button
+                                onClick={() => scroll('right')}
+                                className="pointer-events-auto w-10 h-10 rounded-full bg-brand-gold text-black border border-brand-gold flex items-center justify-center active:scale-95 transition-all shadow-lg"
+                                aria-label="Next Package"
+                            >
+                                <i className="fa-solid fa-chevron-right"></i>
+                            </button>
+                        </div>
+
+                        {/* Scroll Container */}
+                        {/* added pt-16 and md:overflow-visible to fix top tag clipping on all devices */}
+                        <div
+                            ref={scrollContainerRef}
+                            className="flex md:grid md:grid-cols-2 lg:grid-cols-3 gap-8 items-start overflow-x-auto md:overflow-visible snap-x snap-mandatory pt-16 pb-12 md:py-10 px-4 md:px-0 -mx-4 md:mx-0 scrollbar-hide scroll-smooth"
+                        >
                             {pricingData.map((pkg, i) => (
                                 <motion.div
                                     key={i}
@@ -694,11 +771,11 @@
                                     whileInView={{ opacity: 1, y: 0 }}
                                     viewport={{ once: true }}
                                     transition={{ delay: i * 0.15 }}
-                                    className={`relative p-5 md:p-8 rounded-2xl border ${pkg.highlight ? 'border-brand-gold bg-brand-gold/5 transform lg:-translate-y-4 shadow-[0_0_30px_rgba(251,191,36,0.1)]' : 'border-white/10 bg-zinc-900/40'
-                                        } flex flex-col h-full hover:border-brand-gold/50 transition-colors duration-300`}
+                                    className={`relative p-8 rounded-2xl border flex-shrink-0 w-[85vw] md:w-auto snap-center ${pkg.highlight ? 'border-brand-gold bg-brand-gold/5 transform lg:-translate-y-4 shadow-[0_0_30px_rgba(251,191,36,0.1)]' : 'border-white/10 bg-zinc-900/40'
+                                        } flex flex-col h-full hover:border-brand-gold/50 transition-colors duration-300 mt-0`}
                                 >
                                     {pkg.highlight && (
-                                        <div className="absolute top-0 left-1/2 transform -translate-x-1/2 -translate-y-1/2 bg-brand-gold text-black text-[10px] uppercase font-bold tracking-widest px-4 py-1 rounded-full">
+                                        <div className="absolute top-0 left-1/2 transform -translate-x-1/2 -translate-y-1/2 bg-brand-gold text-black text-[10px] md:text-xs uppercase font-bold tracking-widest px-4 py-1 md:px-6 md:py-2 rounded-full whitespace-nowrap z-20 shadow-lg border border-yellow-400">
                                             Most Premium
                                         </div>
                                     )}
@@ -813,9 +890,82 @@
         };
 
         const ContactFooter = () => {
+            const [formData, setFormData] = useState({
+                name: '',
+                date: '',
+                service: 'Wedding Photography',
+                message: '',
+                honeypot: '' // Anti-bot field
+            });
+            const [status, setStatus] = useState('');
+            const [isSubmitting, setIsSubmitting] = useState(false);
+
+            const sanitizeInput = (input) => {
+                // Remove potential XSS vectors like <script>, javascript:, etc.
+                return input.replace(/<[^>]*>/g, '').replace(/javascript:/gi, '').trim();
+            };
+
+            const handleChange = (e) => {
+                const { name, value } = e.target;
+                setFormData(prev => ({ ...prev, [name]: value }));
+            };
+
+            const validateInput = () => {
+                const nameRegex = /^[a-zA-Z\s]*$/; // Only letters and spaces
+                if (!nameRegex.test(formData.name)) {
+                    setStatus("Please enter a valid name (letters only).");
+                    return false;
+                }
+                if (formData.name.length < 2) {
+                    setStatus("Name is too short.");
+                    return false;
+                }
+                if (formData.message.length > 500) {
+                    setStatus("Message is too long (max 500 characters).");
+                    return false;
+                }
+                // Check if message contains suspicious characters
+                if (/[<>]/.test(formData.message)) {
+                    setStatus("Message contains invalid characters.");
+                    return false;
+                }
+                return true;
+            };
+
+            const handleSubmit = (e) => {
+                e.preventDefault();
+                setStatus('');
+
+                // Honeypot check - if filled, it's a bot
+                if (formData.honeypot) {
+                    console.warn("Bot detected.");
+                    return;
+                }
+
+                if (!validateInput()) return;
+
+                setIsSubmitting(true);
+
+                // Sanitize data before using (simulation)
+                const cleanData = {
+                    name: sanitizeInput(formData.name),
+                    date: formData.date,
+                    service: formData.service, // select input is safer but still validate
+                    message: sanitizeInput(formData.message)
+                };
+
+                // Simulate API call
+                setTimeout(() => {
+                    console.log("Secure Form Submitted:", cleanData);
+                    setStatus("Enquiry Sent Successfully! We'll contact you soon.");
+                    setIsSubmitting(false);
+                    setFormData({ name: '', date: '', service: 'Wedding Photography', message: '', honeypot: '' });
+                }, 1500);
+            };
+
             return (
-                <footer id="contact" className="min-h-screen bg-brand-black relative z-20 flex flex-col items-center justify-center p-6">
-                    <div className="w-full max-w-6xl grid md:grid-cols-2 gap-20 my-auto">
+                <footer id="contact" className="min-h-screen bg-brand-black relative z-20 flex flex-col items-center justify-center px-4 py-20 md:p-6">
+                    <div className="w-full max-w-6xl grid md:grid-cols-2 gap-10 md:gap-20 my-auto">
                         <div className="flex flex-col justify-center">
                             <span className="text-brand-gold text-xs font-bold uppercase tracking-[0.25em] mb-4">Get in Touch</span>
                             <h2 className="font-display text-4xl sm:text-5xl md:text-7xl text-white mb-8">Let's Create<br />Magic.</h2>
@@ -827,7 +977,7 @@
                                 <div className="opacity-0 hidden"></div>
                                 <div>
                                     <label className="text-[10px] uppercase tracking-widest text-gray-500 block mb-1">Email</label>
-                                    <a href="mailto:hello@bjmediaworks.in" className="text-white text-xl hover:text-brand-gold transition-colors">hello@bjmediaworks.in</a>
+                                    <a href="mailto:bjmedia11@gmail.com" className="text-white text-xl hover:text-brand-gold transition-colors">bjmedia11@gmail.com</a>
                                 </div>
                                 <div>
                                     <label className="text-[10px] uppercase tracking-widest text-gray-500 block mb-1">Studio</label>
@@ -842,21 +992,51 @@
                             </div>
                         </div>
 
-                        <div className="bg-zinc-900/30 border border-white/5 backdrop-blur-sm p-10 rounded-2xl hover-target">
-                            <form className="space-y-6">
+                        <div className="bg-zinc-900/30 border border-white/5 backdrop-blur-sm p-6 md:p-10 rounded-2xl hover-target">
+                            <form onSubmit={handleSubmit} className="space-y-6">
+                                {/* Honeypot Field - Hidden for users, visible to bots */}
+                                <input
+                                    type="text"
+                                    name="honeypot"
+                                    style={{ display: 'none' }}
+                                    tabIndex="-1"
+                                    autoComplete="off"
+                                    value={formData.honeypot}
+                                    onChange={handleChange}
+                                />
+
                                 <div className="grid grid-cols-2 gap-6">
                                     <div className="flex flex-col">
                                         <label className="text-[10px] uppercase tracking-widest text-gray-500 mb-2">Name</label>
-                                        <input type="text" className="bg-transparent border-b border-white/20 py-2 text-white focus:border-brand-gold outline-none transition-colors" />
+                                        <input
+                                            type="text"
+                                            name="name"
+                                            value={formData.name}
+                                            onChange={handleChange}
+                                            required
+                                            className="bg-transparent border-b border-white/20 py-2 text-white focus:border-brand-gold outline-none transition-colors"
+                                        />
                                     </div>
                                     <div className="flex flex-col">
                                         <label className="text-[10px] uppercase tracking-widest text-gray-500 mb-2">Date</label>
-                                        <input type="date" className="bg-transparent border-b border-white/20 py-2 text-white focus:border-brand-gold outline-none transition-colors" />
+                                        <input
+                                            type="date"
+                                            name="date"
+                                            value={formData.date}
+                                            onChange={handleChange}
+                                            required
+                                            className="bg-transparent border-b border-white/20 py-2 text-white focus:border-brand-gold outline-none transition-colors"
+                                        />
                                     </div>
                                 </div>
                                 <div className="flex flex-col">
                                     <label className="text-[10px] uppercase tracking-widest text-gray-500 mb-2">Service</label>
-                                    <select className="bg-transparent border-b border-white/20 py-2 text-white focus:border-brand-gold outline-none transition-colors [&>option]:text-black">
+                                    <select
+                                        name="service"
+                                        value={formData.service}
+                                        onChange={handleChange}
+                                        className="bg-transparent border-b border-white/20 py-2 text-white focus:border-brand-gold outline-none transition-colors [&>option]:text-black"
+                                    >
                                         <option>Wedding Photography</option>
                                         <option>Pre-Wedding Shoot</option>
                                         <option>Baby Shoot</option>
@@ -865,10 +1045,27 @@
                                 </div>
                                 <div className="flex flex-col">
                                     <label className="text-[10px] uppercase tracking-widest text-gray-500 mb-2">Message</label>
-                                    <textarea rows="4" className="bg-transparent border-b border-white/20 py-2 text-white focus:border-brand-gold outline-none transition-colors"></textarea>
+                                    <textarea
+                                        rows="4"
+                                        name="message"
+                                        value={formData.message}
+                                        onChange={handleChange}
+                                        required
+                                        className="bg-transparent border-b border-white/20 py-2 text-white focus:border-brand-gold outline-none transition-colors"
+                                    ></textarea>
                                 </div>
-                                <button className="w-full bg-brand-gold text-black font-bold uppercase tracking-[0.2em] py-4 mt-4 hover:bg-white transition-colors">
-                                    Send Enquiry
+
+                                {status && (
+                                    <div className={`text-xs uppercase tracking-widest ${status.includes('Successfully') ? 'text-green-400' : 'text-red-400'}`}>
+                                        {status}
+                                    </div>
+                                )}
+
+                                <button
+                                    disabled={isSubmitting}
+                                    className={`w-full bg-brand-gold text-black font-bold uppercase tracking-[0.2em] py-4 mt-4 transition-colors ${isSubmitting ? 'opacity-50 cursor-not-allowed' : 'hover:bg-white'}`}
+                                >
+                                    {isSubmitting ? 'Sending...' : 'Send Enquiry'}
                                 </button>
                             </form>
                         </div>
@@ -1004,6 +1201,17 @@
                     easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)),
                     smooth: true,
                 });
+
+                // Handle initial hash navigation (e.g. from external "Book Now" links)
+                if (window.location.hash) {
+                    setTimeout(() => {
+                        const target = document.querySelector(window.location.hash);
+                        if (target) {
+                            lenis.scrollTo(target);
+                        }
+                    }, 500); // 500ms delay to ensure React has rendered the DOM
+                }
+
                 function raf(time) {
                     lenis.raf(time);
                     requestAnimationFrame(raf);
