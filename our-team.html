@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="Content-Security-Policy"
+        content="default-src 'self' https:; script-src 'self' 'unsafe-inline' https://cdn.tailwindcss.com; img-src 'self' https: data:; style-src 'self' 'unsafe-inline' https://cdnjs.cloudflare.com https://fonts.googleapis.com; font-src 'self' https://cdnjs.cloudflare.com https://fonts.gstatic.com;">
+
+    <title>Our Team | BJ Media Works</title>
+    <meta name="description"
+        content="Meet the creative team behind BJ Media Works. Wedding storytellers, filmmakers, and editors serving Hyderabad and Warangal.">
+    <meta name="keywords"
+        content="BJ Media Works Team, Wedding Photography Team Hyderabad, Cinematic Wedding Crew Warangal">
+    <meta name="author" content="BJ Media Works">
+    <meta name="robots" content="index, follow">
+
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://bjmediaworks.in/our-team.html">
+    <meta property="og:title" content="Our Team | BJ Media Works">
+    <meta property="og:description"
+        content="Meet the creative minds behind BJ Media Works cinematic weddings and timeless portraits.">
+    <meta property="og:image"
+        content="https://images.pexels.com/photos/3184418/pexels-photo-3184418.jpeg?auto=compress&cs=tinysrgb&w=1200">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            black: '#050505',
+                            dark: '#0f0f0f',
+                            gold: '#fbbf24',
+                            amber: '#d97706',
+                            muted: '#9ca3af'
+                        }
+                    },
+                    fontFamily: {
+                        display: ['"Playfair Display"', 'serif'],
+                        sans: ['"Inter"', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body {
+            background: #050505;
+            color: #fff;
+            font-family: "Inter", sans-serif;
+            margin: 0;
+        }
+
+        .text-gradient-gold {
+            background: linear-gradient(to right, #fbbf24, #d97706);
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+    </style>
+</head>
+
+<body>
+    <nav
+        class="fixed top-0 left-0 w-full p-4 md:p-6 flex justify-between items-center z-[100] text-white transition-all duration-300 backdrop-blur-md bg-black/60 border-b border-white/5">
+        <a href="index.html" class="flex items-center gap-3">
+            <img src="logo.png" alt="BJ" class="h-8 md:h-10 opacity-90" />
+            <div class="flex flex-col">
+                <span class="font-display font-bold text-xs md:text-sm uppercase tracking-wider">BJ Media Works</span>
+            </div>
+        </a>
+
+        <div class="hidden md:flex gap-8 font-sans text-xs tracking-[0.2em] font-medium">
+            <a href="index.html#home" class="hover:text-brand-gold transition-colors">HOME</a>
+            <a href="index.html#services" class="hover:text-brand-gold transition-colors">SERVICES</a>
+            <a href="our-team.html" class="text-brand-gold">OUR TEAM</a>
+            <a href="index.html#pricing" class="hover:text-brand-gold transition-colors">PRICING</a>
+            <a href="index.html#gallery" class="hover:text-brand-gold transition-colors">PORTFOLIO</a>
+            <a href="index.html#contact" class="hover:text-brand-gold transition-colors">CONTACT</a>
+        </div>
+
+        <button id="mobile-menu-btn" class="md:hidden text-white p-2">
+            <i class="fa-solid fa-bars text-2xl"></i>
+        </button>
+    </nav>
+
+    <div id="mobile-menu"
+        class="fixed inset-0 bg-brand-black z-[200] flex flex-col justify-center items-center transform translate-x-full transition-transform duration-500">
+        <button id="close-menu-btn" class="absolute top-8 right-8 text-white p-2 hover:text-brand-gold transition-colors">
+            <i class="fa-solid fa-xmark text-3xl"></i>
+        </button>
+
+        <nav class="flex flex-col gap-8 text-center">
+            <a href="index.html#home"
+                class="mobile-link font-display text-4xl text-white hover:text-brand-gold transition-colors italic">Home</a>
+            <a href="index.html#services"
+                class="mobile-link font-display text-4xl text-white hover:text-brand-gold transition-colors italic">Services</a>
+            <a href="our-team.html"
+                class="mobile-link font-display text-4xl text-brand-gold transition-colors italic">Our Team</a>
+            <a href="index.html#pricing"
+                class="mobile-link font-display text-4xl text-white hover:text-brand-gold transition-colors italic">Pricing</a>
+            <a href="index.html#gallery"
+                class="mobile-link font-display text-4xl text-white hover:text-brand-gold transition-colors italic">Portfolio</a>
+            <a href="index.html#contact"
+                class="mobile-link font-display text-4xl text-white hover:text-brand-gold transition-colors italic">Contact</a>
+        </nav>
+
+        <div class="absolute bottom-12 text-center">
+            <div class="text-brand-gold text-xs font-bold uppercase tracking-[0.25em] mb-2">Follow Us</div>
+            <div class="flex gap-6 text-gray-400 justify-center">
+                <a href="https://www.instagram.com/bj_media_works_/" target="_blank" rel="noopener noreferrer"
+                    class="hover:text-brand-gold text-xl"><i class="fa-brands fa-instagram"></i></a>
+                <a href="https://www.youtube.com/@BJMEDIAWORKS11" target="_blank" rel="noopener noreferrer"
+                    class="hover:text-brand-gold text-xl"><i class="fa-brands fa-youtube"></i></a>
+            </div>
+        </div>
+    </div>
+
+    <main class="pt-32 pb-20 px-6 max-w-6xl mx-auto min-h-screen">
+        <header class="mb-16 text-center">
+            <span class="text-brand-gold text-xs font-bold uppercase tracking-[0.25em] mb-2 block">Behind The Lens</span>
+            <h1 class="font-display text-4xl md:text-6xl text-white mb-6">Meet <span class="text-gradient-gold italic">Our Team</span></h1>
+            <p class="text-gray-400 max-w-3xl mx-auto">We are storytellers, filmmakers, and memory keepers. Every wedding and celebration is powered by a dedicated crew that plans, captures, and crafts each frame with care.</p>
+        </header>
+
+        <section class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+            <article class="bg-zinc-900/60 border border-white/10 rounded-2xl p-6">
+                <img src="https://images.pexels.com/photos/220453/pexels-photo-220453.jpeg?auto=compress&cs=tinysrgb&w=300"
+                    alt="Bijja Jayanth" class="w-20 h-20 rounded-full object-cover border-2 border-brand-gold mb-4">
+                <h2 class="font-display text-2xl mb-1">Bijja Jayanth</h2>
+                <p class="text-brand-gold text-xs uppercase tracking-[0.2em] mb-4">Founder & Creative Director</p>
+                <p class="text-sm text-gray-400 leading-relaxed">Leads artistic direction, client storytelling, and visual style for every film and album.</p>
+            </article>
+
+            <article class="bg-zinc-900/60 border border-white/10 rounded-2xl p-6">
+                <img src="https://images.pexels.com/photos/324658/pexels-photo-324658.jpeg?auto=compress&cs=tinysrgb&w=300"
+                    alt="Lead Cinematographer" class="w-20 h-20 rounded-full object-cover border-2 border-brand-gold mb-4">
+                <h2 class="font-display text-2xl mb-1">Lead Cinematographer</h2>
+                <p class="text-brand-gold text-xs uppercase tracking-[0.2em] mb-4">Films & Direction</p>
+                <p class="text-sm text-gray-400 leading-relaxed">Captures cinematic motion, emotional moments, and all key rituals with dynamic framing.</p>
+            </article>
+
+            <article class="bg-zinc-900/60 border border-white/10 rounded-2xl p-6">
+                <img src="https://images.pexels.com/photos/839011/pexels-photo-839011.jpeg?auto=compress&cs=tinysrgb&w=300"
+                    alt="Photography Specialist" class="w-20 h-20 rounded-full object-cover border-2 border-brand-gold mb-4">
+                <h2 class="font-display text-2xl mb-1">Photography Specialist</h2>
+                <p class="text-brand-gold text-xs uppercase tracking-[0.2em] mb-4">Portraits & Candids</p>
+                <p class="text-sm text-gray-400 leading-relaxed">Focuses on timeless portraits, candid expressions, and vibrant event storytelling.</p>
+            </article>
+
+            <article class="bg-zinc-900/60 border border-white/10 rounded-2xl p-6">
+                <img src="https://images.pexels.com/photos/3760263/pexels-photo-3760263.jpeg?auto=compress&cs=tinysrgb&w=300"
+                    alt="Post Production Editor" class="w-20 h-20 rounded-full object-cover border-2 border-brand-gold mb-4">
+                <h2 class="font-display text-2xl mb-1">Post-Production Editor</h2>
+                <p class="text-brand-gold text-xs uppercase tracking-[0.2em] mb-4">Color & Finishing</p>
+                <p class="text-sm text-gray-400 leading-relaxed">Shapes final films and albums through color grading, music sync, and detail-focused edits.</p>
+            </article>
+        </section>
+
+        <section class="mt-14 p-8 md:p-10 rounded-2xl border border-white/10 bg-gradient-to-r from-zinc-900 to-black">
+            <h3 class="font-display text-3xl mb-4">Work With <span class="text-gradient-gold italic">Our Crew</span></h3>
+            <p class="text-gray-300 leading-relaxed mb-8">From intimate pre-wedding sessions to grand celebrations, our team plans coverage that matches your story and style.</p>
+            <a href="index.html#contact"
+                class="inline-block px-8 py-3 bg-brand-gold text-black font-bold uppercase tracking-widest text-xs rounded hover:bg-white transition-colors">Book
+                Your Date</a>
+        </section>
+
+        <footer class="mt-20 pt-8 border-t border-white/5 text-center text-xs text-gray-500 uppercase tracking-widest">
+            <p>&copy; 2026 BJ Media Works. All rights reserved.</p>
+        </footer>
+    </main>
+
+    <script>
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const closeMenuBtn = document.getElementById('close-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const mobileLinks = document.querySelectorAll('.mobile-link');
+
+        function toggleMenu() {
+            mobileMenu.classList.toggle('translate-x-full');
+            document.body.style.overflow = mobileMenu.classList.contains('translate-x-full') ? 'auto' : 'hidden';
+        }
+
+        mobileMenuBtn.addEventListener('click', toggleMenu);
+        closeMenuBtn.addEventListener('click', toggleMenu);
+        mobileLinks.forEach(link => link.addEventListener('click', toggleMenu));
+    </script>
+</body>
+
+</html>
