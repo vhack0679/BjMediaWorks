@@ -113,6 +113,33 @@ try {
         exit;
     }
 
+    // Duplicate protection: block re-submission of the same exact details.
+    $duplicateStmt = $pdo->prepare(
+        'SELECT id
+         FROM academy_registrations
+         WHERE first_name = :first_name
+           AND last_name = :last_name
+           AND gender = :gender
+           AND mobile = :mobile
+           AND email = :email
+           AND city = :city
+           AND education_qualification = :education_qualification
+         LIMIT 1'
+    );
+    $duplicateStmt->bindValue(':first_name', $firstName, PDO::PARAM_STR);
+    $duplicateStmt->bindValue(':last_name', $lastName, PDO::PARAM_STR);
+    $duplicateStmt->bindValue(':gender', $gender, PDO::PARAM_STR);
+    $duplicateStmt->bindValue(':mobile', $mobile, PDO::PARAM_STR);
+    $duplicateStmt->bindValue(':email', $email, PDO::PARAM_STR);
+    $duplicateStmt->bindValue(':city', $city, PDO::PARAM_STR);
+    $duplicateStmt->bindValue(':education_qualification', $educationQualification, PDO::PARAM_STR);
+    $duplicateStmt->execute();
+    if ($duplicateStmt->fetchColumn() !== false) {
+        http_response_code(409);
+        echo json_encode(['error' => 'This registration already exists. Duplicate submission is not allowed.']);
+        exit;
+    }
+
     $insertStmt = $pdo->prepare(
         'INSERT INTO academy_registrations
         (first_name, last_name, gender, mobile, email, city, education_qualification, ip_address, user_agent)
