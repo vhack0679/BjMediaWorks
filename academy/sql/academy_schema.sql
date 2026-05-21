@@ -1,8 +1,7 @@
-CREATE DATABASE IF NOT EXISTS if0_35813187_bjmediaworks_academ
-  CHARACTER SET utf8mb4
-  COLLATE utf8mb4_unicode_ci;
-
-USE if0_35813187_bjmediaworks_academ;
+-- InfinityFree note:
+-- 1) Open phpMyAdmin from your hosting panel
+-- 2) Select database: if0_35813187_bjmediaworks_academ
+-- 3) Import this file (do not run CREATE DATABASE)
 
 CREATE TABLE IF NOT EXISTS academy_registrations (
   id BIGINT UNSIGNED NOT NULL AUTO_INCREMENT,
@@ -21,4 +20,4 @@ CREATE TABLE IF NOT EXISTS academy_registrations (
   KEY idx_email (email),
   KEY idx_mobile (mobile),
   KEY idx_ip_created (ip_address, created_at)
-) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+) ENGINE=MyISAM DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;

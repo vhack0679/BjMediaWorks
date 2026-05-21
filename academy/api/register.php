@@ -6,6 +6,7 @@ header('X-Content-Type-Options: nosniff');
 header('X-Frame-Options: DENY');
 header('Referrer-Policy: no-referrer');
 header('Cache-Control: no-store, no-cache, must-revalidate, max-age=0');
+$debugMode = (getenv('ACADEMY_DEBUG') ?: '0') === '1';
 
 if (($_SERVER['REQUEST_METHOD'] ?? '') !== 'POST') {
     http_response_code(405);
@@ -141,10 +142,15 @@ try {
     http_response_code(400);
     echo json_encode(['error' => 'Invalid JSON payload']);
 } catch (PDOException $e) {
+    // Keep response generic; write exact DB failure to server logs for debugging.
+    error_log('academy register PDO error: ' . $e->getMessage());
     http_response_code(500);
-    echo json_encode(['error' => 'Database error']);
+    $message = 'Database error. Verify DB credentials and table import.';
+    if ($debugMode) {
+        $message .= ' ' . $e->getMessage();
+    }
+    echo json_encode(['error' => $message]);
 } catch (Throwable $e) {
     http_response_code(400);
     echo json_encode(['error' => 'Invalid request']);
 }
-
