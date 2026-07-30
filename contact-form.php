@@ -1,10 +1,4 @@
 <?php
-header('Content-Type: application/json; charset=UTF-8');
-
-// Disable output buffering and error display for security.
-ini_set('display_errors', '0');
-error_reporting(0);
-
 use PHPMailer\PHPMailer\PHPMailer;
 use PHPMailer\PHPMailer\Exception;
 use PHPMailer\PHPMailer\SMTP;
@@ -12,6 +6,12 @@ use PHPMailer\PHPMailer\SMTP;
 require_once __DIR__ . '/PHPMailer/PHPMailer.php';
 require_once __DIR__ . '/PHPMailer/Exception.php';
 require_once __DIR__ . '/PHPMailer/SMTP.php';
+
+header('Content-Type: application/json; charset=UTF-8');
+
+// Disable output buffering and error display for security.
+ini_set('display_errors', '0');
+error_reporting(0);
 
 if ($_SERVER['REQUEST_METHOD'] !== 'POST') {
     http_response_code(405);
