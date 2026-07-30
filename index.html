@@ -1133,6 +1133,7 @@
             const [formData, setFormData] = useState({
                 name: '',
                 email: '',
+                phone: '',
                 date: '',
                 service: 'Wedding Photography',
                 message: '',
@@ -1159,6 +1160,7 @@
             const validateInput = () => {
                 const nameRegex = /^[a-zA-Z\s.']+$/;
                 const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+                const phoneRegex = /^\d{10}$/;
 
                 if (!emailRegex.test(formData.email)) {
                     setStatus({ variant: 'error', text: 'Please enter a valid email address.' });
@@ -1172,6 +1174,11 @@
                 }
                 if (formData.name.length < 2) {
                     setStatus({ variant: 'error', text: 'Name is too short.' });
+                    setShowPopup(true);
+                    return false;
+                }
+                if (!phoneRegex.test(formData.phone)) {
+                    setStatus({ variant: 'error', text: 'Please enter a valid 10-digit phone number.' });
                     setShowPopup(true);
                     return false;
                 }
@@ -1212,6 +1219,7 @@
                 const cleanData = {
                     name: sanitizeInput(formData.name),
                     email: sanitizeEmail(formData.email),
+                    phone: formData.phone,
                     date: formData.date,
                     service: formData.service,
                     message: sanitizeInput(formData.message),
@@ -1234,7 +1242,7 @@
 
                     setStatus({ variant: 'success', text: result.message || "Your enquiry was sent successfully! We'll contact you soon." });
                     setShowPopup(true);
-                    setFormData({ name: '', email: '', date: '', service: 'Wedding Photography', message: '', honeypot: '' });
+                    setFormData({ name: '', email: '', phone: '', date: '', service: 'Wedding Photography', message: '', honeypot: '' });
                 } catch (error) {
                     setStatus({ variant: 'error', text: error.message || 'Failed to send enquiry. Please try again later.' });
                     setShowPopup(true);
@@ -1310,6 +1318,22 @@
                                             placeholder="you@example.com"
                                         />
                                     </div>
+                                </div>
+                                <div className="flex flex-col">
+                                    <label className="text-[10px] uppercase tracking-widest text-gray-500 mb-2">Phone number</label>
+                                    <input
+                                        type="tel"
+                                        name="phone"
+                                        value={formData.phone}
+                                        onChange={handleChange}
+                                        required
+                                        inputMode="numeric"
+                                        pattern="[0-9]{10}"
+                                        maxLength="10"
+                                        autoComplete="tel"
+                                        className="bg-transparent border-b border-white/20 py-2 text-white focus:border-brand-gold outline-none transition-colors"
+                                        placeholder="10-digit phone number"
+                                    />
                                 </div>
                                 <div className="grid grid-cols-2 gap-6">
                                     <div className="flex flex-col">
