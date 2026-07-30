@@ -3,10 +3,6 @@ use PHPMailer\PHPMailer\PHPMailer;
 use PHPMailer\PHPMailer\Exception;
 use PHPMailer\PHPMailer\SMTP;
 
-require_once __DIR__ . '/PHPMailer/PHPMailer.php';
-require_once __DIR__ . '/PHPMailer/Exception.php';
-require_once __DIR__ . '/PHPMailer/SMTP.php';
-
 header('Content-Type: application/json; charset=UTF-8');
 
 // Disable output buffering and error display for security.
@@ -120,6 +116,9 @@ if (
     file_exists(__DIR__ . '/PHPMailer/Exception.php') &&
     file_exists(__DIR__ . '/PHPMailer/SMTP.php')
 ) {
+    require_once __DIR__ . '/PHPMailer/PHPMailer.php';
+    require_once __DIR__ . '/PHPMailer/Exception.php';
+    require_once __DIR__ . '/PHPMailer/SMTP.php';
     $phPMailerLoaded = class_exists('PHPMailer\\PHPMailer\\PHPMailer');
 }
 
