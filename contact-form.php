@@ -21,6 +21,8 @@ register_shutdown_function(function () {
     }
 });
 
+logContactFormError('contact-form.php executed');
+
 if ($_SERVER['REQUEST_METHOD'] !== 'POST') {
     http_response_code(405);
     echo json_encode(['success' => false, 'message' => 'Method not allowed.']);
@@ -128,19 +130,32 @@ function logContactFormError($message) {
 }
 
 $phPMailerLoaded = false;
-if (
-    file_exists(__DIR__ . '/PHPMailer/PHPMailer.php') &&
-    file_exists(__DIR__ . '/PHPMailer/Exception.php') &&
-    file_exists(__DIR__ . '/PHPMailer/SMTP.php')
-) {
-    require_once __DIR__ . '/PHPMailer/PHPMailer.php';
-    require_once __DIR__ . '/PHPMailer/Exception.php';
-    require_once __DIR__ . '/PHPMailer/SMTP.php';
-    $phPMailerLoaded = class_exists('PHPMailer\\PHPMailer\\PHPMailer');
+$phPMailerPath = __DIR__ . '/PHPMailer/PHPMailer';
+$phPMailerFiles = ['PHPMailer.php', 'Exception.php', 'SMTP.php'];
+$missingFiles = [];
+
+foreach ($phPMailerFiles as $file) {
+    if (!file_exists($phPMailerPath . '/' . $file)) {
+        $missingFiles[] = $file;
+    }
 }
 
-if ($phPMailerLoaded) {
-    try {
+if (empty($missingFiles)) {
+    require_once $phPMailerPath . '/PHPMailer.php';
+    require_once $phPMailerPath . '/Exception.php';
+    require_once $phPMailerPath . '/SMTP.php';
+    if (class_exists('PHPMailer\\PHPMailer\\PHPMailer', false)) {
+        $phPMailerLoaded = true;
+        logContactFormError('PHPMailer loaded successfully.');
+    } else {
+        logContactFormError('PHPMailer files included but class not found.');
+    }
+} else {
+    logContactFormError('PHPMailer files missing in ' . $phPMailerPath . ': ' . implode(', ', $missingFiles));
+}
+
+try {
+    if ($phPMailerLoaded) {
         $mail = new PHPMailer(true);
         $mail->CharSet = 'UTF-8';
         $mail->isSMTP();
@@ -171,14 +186,16 @@ if ($phPMailerLoaded) {
         } else {
             logContactFormError('PHPMailer admin send failed: ' . $mail->ErrorInfo);
         }
-    } catch (Exception $e) {
-        logContactFormError('PHPMailer exception: ' . $e->getMessage());
-        $sentAdmin = false;
-        $sentCustomer = false;
+    } else {
+        throw new Exception('PHPMailer not loaded.');
     }
+} catch (Exception $e) {
+    logContactFormError('PHPMailer exception: ' . $e->getMessage());
+    $sentAdmin = false;
+    $sentCustomer = false;
 }
 
-if (!$phPMailerLoaded || !$sentAdmin) {
+if (!$sentAdmin) {
     if (!$phPMailerLoaded) {
         logContactFormError('PHPMailer not loaded, using fallback mail().');
     }
@@ -188,8 +205,11 @@ if (!$phPMailerLoaded || !$sentAdmin) {
     $sentAdmin = sendPlainMail($adminEmail, $subjectAdmin, $bodyAdmin, $adminEmail, $email);
     if ($sentAdmin) {
         $sentCustomer = sendPlainMail($email, $subjectCustomer, $bodyCustomer, $adminEmail, $adminEmail);
+        if (!$sentCustomer) {
+            logContactFormError('Fallback mail() succeeded for admin, but customer email failed.');
+        }
     } else {
-        logContactFormError('Fallback mail() failed for admin.');
+        logContactFormError('Fallback mail() failed for admin. Last error: ' . print_r(error_get_last(), true));
     }
 }
 
