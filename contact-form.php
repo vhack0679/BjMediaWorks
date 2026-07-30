@@ -9,6 +9,18 @@ header('Content-Type: application/json; charset=UTF-8');
 ini_set('display_errors', '0');
 error_reporting(0);
 
+set_error_handler(function ($severity, $message, $file, $line) {
+    throw new ErrorException($message, 0, $severity, $file, $line);
+});
+
+register_shutdown_function(function () {
+    $error = error_get_last();
+    if ($error && in_array($error['type'], [E_ERROR, E_PARSE, E_CORE_ERROR, E_COMPILE_ERROR])) {
+        http_response_code(500);
+        echo json_encode(['success' => false, 'message' => 'A server error occurred. Please try again later.']);
+    }
+});
+
 if ($_SERVER['REQUEST_METHOD'] !== 'POST') {
     http_response_code(405);
     echo json_encode(['success' => false, 'message' => 'Method not allowed.']);
@@ -110,6 +122,11 @@ function sendPlainMail($to, $subject, $htmlContent, $fromEmail, $replyTo = null)
     return mail($to, $subject, $body, implode("\r\n", $headers), '-f' . $fromEmail);
 }
 
+function logContactFormError($message) {
+    $logPath = __DIR__ . '/contact-form.log';
+    error_log(date('[Y-m-d H:i:s] ') . $message . "\n", 3, $logPath);
+}
+
 $phPMailerLoaded = false;
 if (
     file_exists(__DIR__ . '/PHPMailer/PHPMailer.php') &&
@@ -124,15 +141,16 @@ if (
 
 if ($phPMailerLoaded) {
     try {
-        $mail = new PHPMailer\PHPMailer\PHPMailer(true);
+        $mail = new PHPMailer(true);
         $mail->CharSet = 'UTF-8';
         $mail->isSMTP();
         $mail->Host = 'smtp.gmail.com';
         $mail->SMTPAuth = true;
         $mail->Username = 'bjmediaworksin@gmail.com';
         $mail->Password = 'jzbj ozcl rqyn ypqv';
-        $mail->SMTPSecure = PHPMailer\PHPMailer\PHPMailer::ENCRYPTION_STARTTLS;
+        $mail->SMTPSecure = PHPMailer::ENCRYPTION_STARTTLS;
         $mail->Port = 587;
+        $mail->SMTPDebug = SMTP::DEBUG_OFF;
         $mail->setFrom('contact@bjmediaworks.in', 'BJ Media Works');
         $mail->addAddress($adminEmail, $siteName . ' Admin');
         $mail->addReplyTo('contact@bjmediaworks.in', 'BJ Media Works');
@@ -150,15 +168,28 @@ if ($phPMailerLoaded) {
             $mail->Body = $bodyCustomer;
             $mail->AltBody = strip_tags(str_replace(['<br>', '<br/>', '<br />'], "\n", $bodyCustomer));
             $sentCustomer = $mail->send();
+        } else {
+            logContactFormError('PHPMailer admin send failed: ' . $mail->ErrorInfo);
         }
     } catch (Exception $e) {
+        logContactFormError('PHPMailer exception: ' . $e->getMessage());
         $sentAdmin = false;
         $sentCustomer = false;
     }
-} else {
+}
+
+if (!$phPMailerLoaded || !$sentAdmin) {
+    if (!$phPMailerLoaded) {
+        logContactFormError('PHPMailer not loaded, using fallback mail().');
+    }
+    if (isset($mail) && !$sentAdmin) {
+        logContactFormError('PHPMailer error info: ' . $mail->ErrorInfo);
+    }
     $sentAdmin = sendPlainMail($adminEmail, $subjectAdmin, $bodyAdmin, $adminEmail, $email);
     if ($sentAdmin) {
         $sentCustomer = sendPlainMail($email, $subjectCustomer, $bodyCustomer, $adminEmail, $adminEmail);
+    } else {
+        logContactFormError('Fallback mail() failed for admin.');
     }
 }
 
