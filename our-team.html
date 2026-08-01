@@ -7,21 +7,28 @@
     <meta http-equiv="Content-Security-Policy"
         content="default-src 'self' https:; script-src 'self' 'unsafe-inline' https://cdn.tailwindcss.com; img-src 'self' https: data:; style-src 'self' 'unsafe-inline' https://cdnjs.cloudflare.com https://fonts.googleapis.com; font-src 'self' https://cdnjs.cloudflare.com https://fonts.gstatic.com;">
 
-    <title>Our Team | BJ Media Works</title>
+    <title>Meet the BJ Media Works Team | Wedding Photography Experts</title>
     <meta name="description"
-        content="Meet the creative team behind BJ Media Works. Wedding storytellers, filmmakers, and editors serving Hyderabad and Warangal.">
+        content="Meet the BJ Media Works creative team in Warangal and Hyderabad—wedding photographers, cinematographers, editors, and production specialists creating cinematic celebrations.">
     <meta name="keywords"
-        content="BJ Media Works Team, Wedding Photography Team Hyderabad, Cinematic Wedding Crew Warangal">
+        content="BJ Media Works team, wedding photography team Warangal, wedding photographers Hyderabad, cinematographers Warangal, candid photographers Hyderabad, wedding film editors">
     <meta name="author" content="BJ Media Works">
     <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://bjmediaworks.in/our-team.html">
 
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://bjmediaworks.in/our-team.html">
-    <meta property="og:title" content="Our Team | BJ Media Works">
+    <meta property="og:title" content="Meet the BJ Media Works Team">
     <meta property="og:description"
-        content="Meet the creative minds behind BJ Media Works cinematic weddings and timeless portraits.">
+        content="Meet the photographers, cinematographers, editors, and production team behind BJ Media Works.">
     <meta property="og:image"
-        content="https://images.pexels.com/photos/3184418/pexels-photo-3184418.jpeg?auto=compress&cs=tinysrgb&w=1200">
+        content="https://bjmediaworks.in/logo.png">
+    <meta property="og:site_name" content="BJ Media Works">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Meet the BJ Media Works Team">
+    <meta name="twitter:description" content="The creative team behind cinematic wedding photography and films in Warangal and Hyderabad.">
+    <meta name="geo.region" content="IN-TG">
+    <meta name="geo.placename" content="Warangal">
 
     <script src="https://cdn.tailwindcss.com"></script>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
@@ -31,6 +38,38 @@
     <link
         href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600;700&display=swap"
         rel="stylesheet">
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "LocalBusiness",
+          "@id": "https://bjmediaworks.in/#business",
+          "name": "BJ Media Works",
+          "url": "https://bjmediaworks.in/",
+          "image": "https://bjmediaworks.in/logo.png",
+          "telephone": "+919573357883",
+          "email": "contact@bjmediaworks.in",
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Warangal",
+            "addressRegion": "Telangana",
+            "addressCountry": "IN"
+          },
+          "sameAs": ["https://www.instagram.com/bj_media_works_/", "https://www.youtube.com/@BJMEDIAWORKS11"]
+        },
+        {
+          "@type": "CollectionPage",
+          "@id": "https://bjmediaworks.in/our-team.html#webpage",
+          "url": "https://bjmediaworks.in/our-team.html",
+          "name": "Meet the BJ Media Works Team",
+          "description": "The creative team behind BJ Media Works wedding photography and films.",
+          "about": { "@id": "https://bjmediaworks.in/#business" }
+        }
+      ]
+    }
+    </script>
 
     <script>
         tailwind.config = {
@@ -67,6 +106,117 @@
             -webkit-background-clip: text;
             background-clip: text;
             -webkit-text-fill-color: transparent;
+        }
+
+        .team-card {
+            position: relative;
+            min-height: 425px;
+            overflow: hidden;
+            isolation: isolate;
+            background: #161616;
+            box-shadow: 0 20px 50px rgba(0, 0, 0, .22);
+            cursor: zoom-in;
+        }
+
+        .team-card::after {
+            content: '';
+            position: absolute;
+            inset: 0;
+            z-index: 1;
+            background: linear-gradient(180deg, rgba(5, 5, 5, 0) 52%, rgba(5, 5, 5, .18) 66%, rgba(5, 5, 5, .96) 100%);
+        }
+
+        .team-card img {
+            width: 100%;
+            height: 100%;
+            position: absolute;
+            inset: 0;
+            object-fit: contain;
+            object-position: center;
+            transition: transform .6s ease;
+        }
+
+        .team-card:hover img { transform: scale(1.02); }
+
+        .team-card:focus-visible { outline: 2px solid #fbbf24; outline-offset: 4px; }
+
+        .team-card--featured {
+            grid-column: 1 / -1;
+            width: 100%;
+            max-width: 360px;
+            justify-self: center;
+        }
+
+        .team-card--support {
+            grid-column: 1 / -1;
+            width: 100%;
+            max-width: 360px;
+            justify-self: center;
+        }
+
+        .team-card--manager,
+        .team-card--department {
+            width: 100%;
+            max-width: 360px;
+            justify-self: center;
+        }
+
+        @media (min-width: 1024px) {
+            .team-grid.team-grid { grid-template-columns: repeat(6, minmax(0, 1fr)) !important; }
+            .team-card--manager { grid-column: span 3; }
+            .team-card--department { grid-column: span 2; }
+            .team-card--support { grid-column: 3 / span 2; }
+        }
+
+        .team-card__content {
+            position: absolute;
+            z-index: 2;
+            right: 0;
+            bottom: 0;
+            left: 0;
+            padding: 1.5rem;
+        }
+
+        .team-card__line {
+            width: 2.75rem;
+            height: 2px;
+            margin-bottom: .9rem;
+            background: #fbbf24;
+        }
+
+        .photo-modal {
+            display: none;
+            position: fixed;
+            z-index: 300;
+            inset: 0;
+            padding: 1.25rem;
+            background: rgba(0, 0, 0, .92);
+            align-items: center;
+            justify-content: center;
+        }
+
+        .photo-modal.is-open { display: flex; }
+
+        .photo-modal__image {
+            display: block;
+            max-width: min(92vw, 680px);
+            max-height: 82vh;
+            object-fit: contain;
+            border-radius: 1rem;
+            border: 1px solid rgba(251, 191, 36, .45);
+            box-shadow: 0 25px 80px rgba(0, 0, 0, .65);
+        }
+
+        .photo-modal__close {
+            position: absolute;
+            top: 1rem;
+            right: 1rem;
+            width: 2.8rem;
+            height: 2.8rem;
+            border: 1px solid rgba(255, 255, 255, .25);
+            border-radius: 9999px;
+            color: white;
+            background: rgba(0, 0, 0, .55);
         }
     </style>
 </head>
@@ -134,52 +284,66 @@
             <p class="text-gray-400 max-w-3xl mx-auto">We are storytellers, filmmakers, and memory keepers. Every wedding and celebration is powered by a dedicated crew that plans, captures, and crafts each frame with care.</p>
         </header>
 
-        <section class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
-            <article class="bg-zinc-900/60 border border-white/10 rounded-2xl p-6">
-                <img src="https://images.pexels.com/photos/220453/pexels-photo-220453.jpeg?auto=compress&cs=tinysrgb&w=300"
-                    alt="Bijja Jayanth" class="w-20 h-20 rounded-full object-cover border-2 border-brand-gold mb-4">
-                <h2 class="font-display text-2xl mb-1">Bijja Jayanth</h2>
-                <p class="text-brand-gold text-xs uppercase tracking-[0.2em] mb-4">Founder & Creative Director</p>
-                <p class="text-sm text-gray-400 leading-relaxed">Leads artistic direction, client storytelling, and visual style for every film and album.</p>
+        <section aria-label="BJ Media Works team" class="team-grid grid sm:grid-cols-2 gap-5 md:gap-6">
+            <article class="team-card team-card--featured rounded-2xl border border-white/10" tabindex="0" role="button" aria-label="Preview CEO photo">
+                <img src="https://res.cloudinary.com/blinu40t/image/upload/v1785590506/WhatsApp_Image_2026-07-29_at_10.48.34_AM_1_lserdg.jpg" alt="BJ Media Works CEO" loading="eager">
+                <div class="team-card__content"><div class="team-card__line"></div><p class="text-brand-gold text-[10px] font-bold uppercase tracking-[.24em] mb-2">Leadership</p><h2 class="font-display text-3xl text-white">CEO</h2></div>
             </article>
-
-            <article class="bg-zinc-900/60 border border-white/10 rounded-2xl p-6">
-                <img src="https://images.pexels.com/photos/324658/pexels-photo-324658.jpeg?auto=compress&cs=tinysrgb&w=300"
-                    alt="Lead Cinematographer" class="w-20 h-20 rounded-full object-cover border-2 border-brand-gold mb-4">
-                <h2 class="font-display text-2xl mb-1">Lead Cinematographer</h2>
-                <p class="text-brand-gold text-xs uppercase tracking-[0.2em] mb-4">Films & Direction</p>
-                <p class="text-sm text-gray-400 leading-relaxed">Captures cinematic motion, emotional moments, and all key rituals with dynamic framing.</p>
+            <article class="team-card team-card--manager rounded-2xl border border-white/10" tabindex="0" role="button" aria-label="Preview General Manager photo">
+                <img src="https://res.cloudinary.com/blinu40t/image/upload/v1785590506/WhatsApp_Image_2026-07-29_at_10.48.34_AM_l6ichd.jpg" alt="BJ Media Works General Manager" loading="lazy">
+                <div class="team-card__content"><div class="team-card__line"></div><p class="text-brand-gold text-[10px] font-bold uppercase tracking-[.24em] mb-2">Operations</p><h2 class="font-display text-3xl text-white">General Manager</h2></div>
             </article>
-
-            <article class="bg-zinc-900/60 border border-white/10 rounded-2xl p-6">
-                <img src="https://images.pexels.com/photos/839011/pexels-photo-839011.jpeg?auto=compress&cs=tinysrgb&w=300"
-                    alt="Photography Specialist" class="w-20 h-20 rounded-full object-cover border-2 border-brand-gold mb-4">
-                <h2 class="font-display text-2xl mb-1">Photography Specialist</h2>
-                <p class="text-brand-gold text-xs uppercase tracking-[0.2em] mb-4">Portraits & Candids</p>
-                <p class="text-sm text-gray-400 leading-relaxed">Focuses on timeless portraits, candid expressions, and vibrant event storytelling.</p>
+            <article class="team-card team-card--manager rounded-2xl border border-white/10" tabindex="0" role="button" aria-label="Preview Technical Manager photo">
+                <img src="https://res.cloudinary.com/blinu40t/image/upload/v1785590633/05.jpg_bjysvw.jpg" alt="BJ Media Works Technical Manager" loading="lazy">
+                <div class="team-card__content"><div class="team-card__line"></div><p class="text-brand-gold text-[10px] font-bold uppercase tracking-[.24em] mb-2">Production</p><h2 class="font-display text-3xl text-white">Technical Manager</h2></div>
             </article>
-
-            <article class="bg-zinc-900/60 border border-white/10 rounded-2xl p-6">
-                <img src="https://images.pexels.com/photos/3760263/pexels-photo-3760263.jpeg?auto=compress&cs=tinysrgb&w=300"
-                    alt="Post Production Editor" class="w-20 h-20 rounded-full object-cover border-2 border-brand-gold mb-4">
-                <h2 class="font-display text-2xl mb-1">Post-Production Editor</h2>
-                <p class="text-brand-gold text-xs uppercase tracking-[0.2em] mb-4">Color & Finishing</p>
-                <p class="text-sm text-gray-400 leading-relaxed">Shapes final films and albums through color grading, music sync, and detail-focused edits.</p>
+            <article class="team-card team-card--department rounded-2xl border border-white/10" tabindex="0" role="button" aria-label="Preview Head of Cinematography photo">
+                <img src="https://res.cloudinary.com/blinu40t/image/upload/v1785590505/WhatsApp_Image_2026-07-29_at_10.48.35_AM_1_p7hiwu.jpg" alt="BJ Media Works Head of Cinematography" loading="lazy">
+                <div class="team-card__content"><div class="team-card__line"></div><p class="text-brand-gold text-[10px] font-bold uppercase tracking-[.24em] mb-2">Visual Direction</p><h2 class="font-display text-3xl text-white">HOD Cinematography</h2></div>
+            </article>
+            <article class="team-card team-card--department rounded-2xl border border-white/10" tabindex="0" role="button" aria-label="Preview Senior Candid Photographer photo">
+                <img src="https://res.cloudinary.com/blinu40t/image/upload/v1785590505/WhatsApp_Image_2026-07-29_at_10.48.35_AM_pxxdsi.jpg" alt="BJ Media Works Senior Candid Photographer" loading="lazy">
+                <div class="team-card__content"><div class="team-card__line"></div><p class="text-brand-gold text-[10px] font-bold uppercase tracking-[.24em] mb-2">Photography</p><h2 class="font-display text-3xl text-white">HOD Candid Photographer</h2></div>
+            </article>
+            <article class="team-card team-card--department rounded-2xl border border-white/10" tabindex="0" role="button" aria-label="Preview Head of Editing photo">
+                <img src="https://res.cloudinary.com/blinu40t/image/upload/v1785590505/WhatsApp_Image_2026-07-29_at_10.48.35_AM_2_vif36m.jpg" alt="BJ Media Works Head of Editing" loading="lazy">
+                <div class="team-card__content"><div class="team-card__line"></div><p class="text-brand-gold text-[10px] font-bold uppercase tracking-[.24em] mb-2">Post Production</p><h2 class="font-display text-3xl text-white">HOD Editor</h2></div>
+            </article>
+            <article class="team-card team-card--support rounded-2xl border border-white/10" tabindex="0" role="button" aria-label="Preview Office Support photo">
+                <img src="https://res.cloudinary.com/blinu40t/image/upload/v1785590506/WhatsApp_Image_2026-07-29_at_10.48.34_AM_2_qrirnk.jpg" alt="BJ Media Works Office Support" loading="lazy">
+                <div class="team-card__content"><div class="team-card__line"></div><p class="text-brand-gold text-[10px] font-bold uppercase tracking-[.24em] mb-2">Support</p><h2 class="font-display text-3xl text-white">Office Boy</h2></div>
             </article>
         </section>
 
-        <section class="mt-14 p-8 md:p-10 rounded-2xl border border-white/10 bg-gradient-to-r from-zinc-900 to-black">
-            <h3 class="font-display text-3xl mb-4">Work With <span class="text-gradient-gold italic">Our Crew</span></h3>
-            <p class="text-gray-300 leading-relaxed mb-8">From intimate pre-wedding sessions to grand celebrations, our team plans coverage that matches your story and style.</p>
-            <a href="index.html#contact"
-                class="inline-block px-8 py-3 bg-brand-gold text-black font-bold uppercase tracking-widest text-xs rounded hover:bg-white transition-colors">Book
-                Your Date</a>
-        </section>
-
-        <footer class="mt-20 pt-8 border-t border-white/5 text-center text-xs text-gray-500 uppercase tracking-widest">
-            <p>&copy; 2026 BJ Media Works. All rights reserved.</p>
-        </footer>
     </main>
+
+    <footer id="contact" class="bg-brand-black relative z-20 px-4 py-20 md:p-12">
+        <div class="w-full max-w-6xl mx-auto">
+            <div class="flex flex-col justify-center max-w-xl">
+                <span class="text-brand-gold text-xs font-bold uppercase tracking-[0.25em] mb-4">Book Your Shoot</span>
+                <h2 class="font-display text-4xl sm:text-5xl md:text-7xl text-white mb-8">Let's Plan Your<br>Next Story.</h2>
+                <p class="text-gray-400 text-sm leading-relaxed mb-8">Share your date, budget, and event type and we’ll help you move from idea to booking with clear guidance.</p>
+                <div class="space-y-8 font-sans text-sm">
+                    <div><span class="text-[10px] uppercase tracking-widest text-gray-500 block mb-1">Phone</span><a href="tel:+919573357883" class="text-white text-xl hover:text-brand-gold transition-colors">+91 95733 57883</a></div>
+                    <div><span class="text-[10px] uppercase tracking-widest text-gray-500 block mb-1">Email</span><a href="mailto:contact@bjmediaworks.in" class="text-white text-xl hover:text-brand-gold transition-colors">contact@bjmediaworks.in</a></div>
+                    <div><span class="text-[10px] uppercase tracking-widest text-gray-500 block mb-1">Studio</span><p class="text-white text-xl">Warangal • Hyderabad</p></div>
+                </div>
+                <div class="flex gap-6 mt-12 text-gray-400">
+                    <a href="https://www.instagram.com/bj_media_works_/" target="_blank" rel="noopener noreferrer" aria-label="BJ Media Works on Instagram" class="hover:text-brand-gold text-xl"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="https://www.youtube.com/@BJMEDIAWORKS11" target="_blank" rel="noopener noreferrer" aria-label="BJ Media Works on YouTube" class="hover:text-brand-gold text-xl"><i class="fa-brands fa-youtube"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="w-full max-w-6xl mx-auto mt-16 pt-8 border-t border-white/5 flex flex-col md:flex-row justify-between items-center text-[10px] uppercase tracking-widest text-gray-500 font-sans gap-4 text-center md:text-left">
+            <p>&copy; 2026 BJ Media Works. All rights reserved.</p>
+            <div class="flex flex-col sm:flex-row gap-2 sm:gap-4 items-center"><a href="privacy-policy.html" class="hover:text-brand-gold transition-colors">Privacy &amp; Refund Policy</a><span class="hidden sm:inline">|</span><p>Developed by <a href="#" class="text-brand-gold hover:text-white transition-colors">Vishal Marati</a></p></div>
+        </div>
+    </footer>
+
+    <div id="photo-modal" class="photo-modal" role="dialog" aria-modal="true" aria-label="Team photo preview" aria-hidden="true">
+        <button id="photo-modal-close" class="photo-modal__close" type="button" aria-label="Close photo preview"><i class="fa-solid fa-xmark text-xl"></i></button>
+        <img id="photo-modal-image" class="photo-modal__image" src="" alt="">
+    </div>
 
     <script>
         const mobileMenuBtn = document.getElementById('mobile-menu-btn');
@@ -195,6 +359,46 @@
         mobileMenuBtn.addEventListener('click', toggleMenu);
         closeMenuBtn.addEventListener('click', toggleMenu);
         mobileLinks.forEach(link => link.addEventListener('click', toggleMenu));
+
+        const photoModal = document.getElementById('photo-modal');
+        const photoModalImage = document.getElementById('photo-modal-image');
+        const photoModalClose = document.getElementById('photo-modal-close');
+        const teamCards = document.querySelectorAll('.team-card');
+        let activeCard;
+
+        function openPhotoPreview(card) {
+            const image = card.querySelector('img');
+            activeCard = card;
+            photoModalImage.src = image.src;
+            photoModalImage.alt = image.alt;
+            photoModal.classList.add('is-open');
+            photoModal.setAttribute('aria-hidden', 'false');
+            document.body.style.overflow = 'hidden';
+            photoModalClose.focus();
+        }
+
+        function closePhotoPreview() {
+            photoModal.classList.remove('is-open');
+            photoModal.setAttribute('aria-hidden', 'true');
+            photoModalImage.src = '';
+            document.body.style.overflow = 'auto';
+            activeCard?.focus();
+        }
+
+        teamCards.forEach(card => {
+            card.addEventListener('click', () => openPhotoPreview(card));
+            card.addEventListener('keydown', event => {
+                if (event.key === 'Enter' || event.key === ' ') {
+                    event.preventDefault();
+                    openPhotoPreview(card);
+                }
+            });
+        });
+
+        photoModalClose.addEventListener('click', closePhotoPreview);
+        photoModal.addEventListener('click', event => { if (event.target === photoModal) closePhotoPreview(); });
+        document.addEventListener('keydown', event => { if (event.key === 'Escape' && photoModal.classList.contains('is-open')) closePhotoPreview(); });
+
     </script>
 </body>
 
