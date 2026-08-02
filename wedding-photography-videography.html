@@ -1,0 +1,1754 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- SEO Meta Tags -->
+    <title>BJ Media Works | Wedding & Corporate Photography in Warangal & Hyderabad</title>
+    <meta name="description"
+        content="Book Warangal & Hyderabad's trusted wedding, corporate, baby, and event photography team. Get a free 20-minute consultation, date availability, and premium cinematic packages.">
+    <meta name="keywords"
+        content="Wedding Photographer Hyderabad, Corporate Photographer Hyderabad, Wedding Photographer Gachibowli, Wedding Photographer Kondapur, Wedding Photographer Jubilee Hills, Baby Shoot Hyderabad, Event Photographer Hyderabad, BJ Media Works, Jayanth Bijja">
+    <meta name="author" content="BJ Media Works">
+    <meta name="robots" content="index, follow">
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://bjmediaworks.in/">
+    <meta property="og:title" content="BJ Media Works | Cinematic Wedding Photography">
+    <meta property="og:description"
+        content="Capturing the Soul of India. Best Wedding Photography & Cinematic Films in Hyderabad and Warangal.">
+    <meta property="og:image" content="https://bjmediaworks.in/assets/images/logobj.png">
+
+    <!-- Geo Tags -->
+    <meta name="geo.region" content="IN-TG">
+    <meta name="geo.placename" content="Hyderabad">
+    <meta name="geo.position" content="17.9689;79.5941">
+    <meta name="ICBM" content="17.9689, 79.5941">
+
+    <!-- React & ReactDOM -->
+    <script crossorigin src="https://unpkg.com/react@18/umd/react.development.js"></script>
+    <script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+
+    <!-- Babel -->
+    <script src="https://unpkg.com/@babel/standalone@7.21.4/babel.min.js"></script>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Lenis Smooth Scroll -->
+    <script src="https://cdn.jsdelivr.net/gh/studio-freight/lenis@1.0.29/bundled/lenis.min.js"></script>
+
+    <!-- Framer Motion -->
+    <script src="https://unpkg.com/framer-motion@10.16.4/dist/framer-motion.js"></script>
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Schema.org JSON-LD -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "LocalBusiness",
+      "name": "BJ Media Works",
+      "image": "https://bjmediaworks.in/assets/images/logobj.png",
+      "@id": "https://bjmediaworks.in/",
+      "url": "https://bjmediaworks.in/",
+      "telephone": "+919573357883",
+      "priceRange": "$$",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Nayeem Nagar",
+        "addressLocality": "Warangal",
+        "addressRegion": "Telangana",
+        "postalCode": "506009",
+        "addressCountry": "IN"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 17.9689,
+        "longitude": 79.5941
+      },
+      "openingHoursSpecification": {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday",
+          "Saturday",
+          "Sunday"
+        ],
+        "opens": "09:00",
+        "closes": "21:00"
+      },
+      "sameAs": [
+        "https://www.instagram.com/bj_media_works_/",
+        "https://www.youtube.com/@BJMEDIAWORKS11"
+      ]
+    }
+    </script>
+
+    <!-- Tailwind Config -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            black: '#050505',
+                            dark: '#0f0f0f',
+                            gold: '#fbbf24', // bj-gold
+                            amber: '#d97706',
+                            muted: '#9ca3af'
+                        }
+                    },
+                    fontFamily: {
+                        display: ['"Playfair Display"', 'serif'],
+                        sans: ['"Inter"', 'sans-serif'],
+                    },
+                    backgroundImage: {
+                        'grain': "url('data:image/svg+xml,%3Csvg viewBox=%220 0 200 200%22 xmlns=%22http://www.w3.org/2000/svg%22%3E%3Cfilter id=%22noiseFilter%22%3E%3CfeTurbulence type=%22fractalNoise%22 baseFrequency=%220.8%22 numOctaves=%223%22 stitchTiles=%22stitch%22/%3E%3C/filter%3E%3Crect width=%22100%25%22 height=%22100%25%22 filter=%22url(%23noiseFilter)%22 opacity=%220.07%22/%3E%3C/svg%3E')",
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        .hero-bg {
+            background-image: linear-gradient(180deg, rgba(5, 5, 5, 0.45), rgba(5, 5, 5, 0.85)), url('https://res.cloudinary.com/blinu40t/image/upload/v1785248738/wedding_i1g3rn.jpg');
+            background-size: cover;
+            background-position: center;
+        }
+
+        html,
+        body {
+            margin: 0;
+            padding: 0;
+            width: 100%;
+            height: 100%;
+            background: #050505;
+            color: white;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        #root {
+            width: 100%;
+            position: relative;
+        }
+
+        ::-webkit-scrollbar {
+            width: 0px;
+            background: transparent;
+            /* Optional: just make scrollbar invisible */
+        }
+
+        .hide-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+
+        .hide-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+
+        /* Lenis */
+        html.lenis {
+            height: auto;
+        }
+
+        .lenis.lenis-smooth {
+            scroll-behavior: auto;
+        }
+
+        .lenis.lenis-smooth [data-lenis-prevent] {
+            overscroll-behavior: contain;
+        }
+
+        .lenis.lenis-stopped {
+            overflow: hidden;
+        }
+
+        .sticky-wrapper {
+            position: relative;
+            height: 400vh;
+        }
+
+        .text-gradient-gold {
+            background: linear-gradient(to right, #fbbf24, #d97706);
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Preloader -->
+    <div id="preloader"
+        style="position: fixed; top: 0; left: 0; width: 100%; height: 100%; background-color: #050505; z-index: 99999; display: flex; justify-content: center; align-items: center; transition: opacity 0.5s ease; pointer-events: auto;">
+        <img src="logo.png" alt="Loading..."
+            style="width: 150px; opacity: 0.8; animation: pulse 2s infinite ease-in-out;" />
+    </div>
+    <style>
+        @keyframes pulse {
+            0% {
+                opacity: 0.6;
+                transform: scale(0.95);
+            }
+
+            50% {
+                opacity: 1;
+                transform: scale(1);
+            }
+
+            100% {
+                opacity: 0.6;
+                transform: scale(0.95);
+            }
+        }
+    </style>
+    <script>
+        window.addEventListener('load', function () {
+            setTimeout(function () {
+                var preloader = document.getElementById('preloader');
+                if (preloader) {
+                    preloader.style.opacity = '0';
+                    preloader.style.pointerEvents = 'none';
+                    setTimeout(function () {
+                        preloader.style.display = 'none';
+                    }, 500);
+                }
+            }, 100);
+        });
+    </script>
+    <div id="root"></div>
+
+    <script type="text/babel">
+        const { useState, useEffect, useRef, useLayoutEffect, useMemo } = React;
+        const { motion, useScroll, useTransform, useSpring, useMotionValueEvent, AnimatePresence } = window.Motion;
+
+        // --- Assets ---
+        // Using the same cam assets for the background visual as requested ("keep same but change content")
+        const TOTAL_FRAMES = 192;
+        const frameImages = Array.from({ length: TOTAL_FRAMES }, (_, i) => {
+            const num = String(i + 1).padStart(3, '0');
+            return `cam/ezgif-frame-${num}.jpg`;
+        });
+
+        // --- Data from BJ Media Works ---
+        const servicesData = [
+            {
+                title: "Wedding Photography",
+                description: "Candid storytelling, traditional portraits, and cinematic coverage for Hyderabad weddings from Haldi to Bidaai.",
+                tag: "Most Booked",
+                image: "https://res.cloudinary.com/blinu40t/image/upload/v1785248738/wedding_i1g3rn.jpg?auto=compress&cs=tinysrgb&w=1200",
+                alt: "Wedding Photographer Hyderabad",
+                link: "wedding-photography-videography.html"
+            },
+            {
+                title: "Pre Wedding",
+                description: "4K highlight films and teaser reels that turn your celebration into a timeless cinematic experience.",
+                tag: "Trending",
+                image: "https://res.cloudinary.com/blinu40t/image/upload/v1785323196/weddingphotographer-bj-media-coupleshot-3_15_452712-168993631456069_oya7q9.jpg?auto=compress&cs=tinysrgb&w=1200",
+                alt: "Wedding Film Maker Hyderabad",
+                link: "pre-wedding-photography.html"
+            },
+            {
+                title: "Corporate Photography",
+                description: "Brand shoots, event coverage, and polished visuals for teams in Hitech City, Gachibowli, Kondapur, and Madhapur.",
+                tag: "Business",
+                image: "https://res.cloudinary.com/blinu40t/image/upload/v1785324330/Screenshot_2026-07-29_165510_eesonb.png?auto=compress&cs=tinysrgb&w=1200",
+                alt: "Corporate Photographer Hyderabad",
+                link: "corporate-event-photography.html"
+            },
+            {
+                title: "Birthday & Celebration",
+                description: "Vibrant photography and reels for birthdays, anniversary parties, and social-media-ready celebrations.",
+                tag: "Fast Turnaround",
+                image: "https://res.cloudinary.com/blinu40t/image/upload/v1785324523/images_dj3t9r.jpg?auto=compress&cs=tinysrgb&w=1200",
+                alt: "Birthday Photographer Hyderabad",
+                link: "corporate-event-photography.html"
+            },
+            {
+                title: "Baby & Maternity",
+                description: "Soft, emotional portrait sessions for new parents, baby milestones, and lasting family memories.",
+                tag: "Warm",
+                image: "https://res.cloudinary.com/blinu40t/image/upload/v1785248738/baby_shoot_rlmuto.jpg?auto=compress&cs=tinysrgb&w=1200",
+                alt: "Baby Shoot Hyderabad",
+                link: "baby-maternity-photography.html"
+            },
+            {
+                title: "Product & Real Estate",
+                description: "Clean, premium visuals for launches, interiors, product showcases, and property listings.",
+                tag: "Commercial",
+                image: "https://res.cloudinary.com/blinu40t/image/upload/v1785324808/ChatGPT_Image_Jul_29_2026_05_03_09_PM_kean6p.png?auto=compress&cs=tinysrgb&w=1200",
+                alt: "Real Estate Photographer Hyderabad",
+                link: "corporate-event-photography.html"
+            },
+            {
+                title: "Engagement",
+                description: "Romantic couple shoots in picturesque locations, engagement sessions, and cinematic pre-wedding shorts.",
+                tag: "Romantic",
+                image: "https://res.cloudinary.com/blinu40t/image/upload/v1785251944/570523379_18012439448799204_3386882218222543058_n.jpg_bbp2fo.jpg?auto=compress&cs=tinysrgb&w=1200",
+                alt: "Pre-Wedding Photography Hyderabad",
+                link: "pre-wedding-photography.html"
+            },
+            {
+                title: "Drone & Aerial Coverage",
+                description: "Certified drone operators capturing breathtaking aerial shots, venue overviews, and cinematic flyovers for weddings.",
+                tag: "Premium",
+                image: "https://res.cloudinary.com/blinu40t/image/upload/v1785323990/image_hhm8fs.png?auto=compress&cs=tinysrgb&w=1200",
+                alt: "Drone Photography Hyderabad",
+                link: "wedding-photography-videography.html"
+            },
+        ];
+
+        const galleryImages = [
+            "https://res.cloudinary.com/blinu40t/image/upload/v1785252633/1689915761_Screenshot_4816_zjph5u.png?auto=compress&cs=tinysrgb&w=1200",
+            "https://res.cloudinary.com/blinu40t/image/upload/v1785323796/weddingphotographer-bj-media-coupleshot-5_15_452712-168993632385819_mblshb.jpg?auto=compress&cs=tinysrgb&w=1200",
+            "https://res.cloudinary.com/blinu40t/image/upload/v1785323795/weddingphotographer-bj-media-coupleshot-4_15_452712-168993631813497_fotzof.webp?auto=compress&cs=tinysrgb&w=1200",
+            "https://res.cloudinary.com/blinu40t/image/upload/v1785323795/weddingphotographer-bj-media-coupleshot-2_15_452712-168993630943417_tgx6iu.webp?auto=compress&cs=tinysrgb&w=1200",
+            "https://res.cloudinary.com/blinu40t/image/upload/v1785324134/469345560_17974450004799204_6621095211445811850_n.jpg_eoqch1.jpg?auto=compress&cs=tinysrgb&w=1200",
+            "https://res.cloudinary.com/blinu40t/image/upload/v1785324181/469094783_17974354598799204_3497457021995015368_n.jpg_uwtsyk.jpg?auto=compress&cs=tinysrgb&w=1200",
+        ];
+
+        const testimonials = [
+            {
+                name: "Rohit & Ananya",
+                role: "Wedding in Jubilee Hills",
+                quote: "We loved the blend of candid emotion and cinematic storytelling. Everything felt polished and effortless.",
+            },
+            {
+                name: "Sandeep",
+                role: "Corporate Event in Hitech City",
+                quote: "The team was punctual, professional, and the final film looked premium from the very first edit.",
+            },
+            {
+                name: "Bhavani",
+                role: "Baby Shoot",
+                quote: "Patient, creative, and so gentle with our baby. These memories are priceless to us now.",
+            },
+        ];
+
+        const pricingData = [
+            {
+                title: "Wedding Packages",
+                subtitle: "Starting from",
+                price: "₹45,000",
+                inclusions: {
+                    coverage: "Candid photography + cinematic highlights",
+                    crew: "1–2 photographers with editing support",
+                    deliverables: "Online gallery + teaser reel",
+                    bonus: "Free consultation and venue planning guidance"
+                },
+                strategicRole: "Best for couples",
+                highlight: true,
+                color: "brand-gold"
+            },
+            {
+                title: "Corporate Events",
+                subtitle: "Starting from",
+                price: "₹12,000",
+                inclusions: {
+                    coverage: "Brand-friendly event coverage and portrait sessions",
+                    crew: "Photography team",
+                    deliverables: "Fast delivery for reels, social posts, and internal use",
+                    bonus: "Quick turnaround and clear package planning"
+                },
+                strategicRole: "Fast & polished",
+                highlight: false,
+                color: "white"
+            },
+            {
+                title: "Birthday / Baby Shoot",
+                subtitle: "Starting from",
+                price: "₹8,000",
+                inclusions: {
+                    coverage: "1 curated session",
+                    crew: "Photographer and editing support",
+                    deliverables: "Edited gallery with delivery in a few days",
+                    bonus: "Location guidance and styling suggestions"
+                },
+                strategicRole: "Affordable",
+                highlight: false,
+                color: "gray-400"
+            }
+        ];
+
+        // --- Components ---
+
+        const CustomCursor = () => {
+            const [mousePosition, setMousePosition] = useState({ x: 0, y: 0 });
+            const [hovered, setHovered] = useState(false);
+
+            useEffect(() => {
+                const onMouseMove = (e) => setMousePosition({ x: e.clientX, y: e.clientY });
+                const onMouseOver = (e) => {
+                    if (e.target.tagName === 'A' || e.target.tagName === 'BUTTON' || e.target.closest('.hover-target')) {
+                        setHovered(true);
+                    } else {
+                        setHovered(false);
+                    }
+                }
+                window.addEventListener("mousemove", onMouseMove);
+                document.addEventListener("mouseover", onMouseOver);
+                return () => {
+                    window.removeEventListener("mousemove", onMouseMove);
+                    document.removeEventListener("mouseover", onMouseOver);
+                }
+            }, []);
+
+            return (
+                <>
+                    <motion.div
+                        className="fixed top-0 left-0 w-2 h-2 bg-brand-gold rounded-full pointer-events-none z-[9999] mix-blend-exclusion"
+                        animate={{ x: mousePosition.x - 4, y: mousePosition.y - 4 }}
+                        transition={{ type: "tween", ease: "backOut", duration: 0 }}
+                    />
+                    <motion.div
+                        className="fixed top-0 left-0 w-10 h-10 border border-brand-gold/50 rounded-full pointer-events-none z-[9999] mix-blend-exclusion"
+                        animate={{
+                            x: mousePosition.x - 20,
+                            y: mousePosition.y - 20,
+                            scale: hovered ? 1.5 : 1,
+                            opacity: hovered ? 0.8 : 0.3,
+                            borderColor: hovered ? '#fbbf24' : 'rgba(251, 191, 36, 0.3)'
+                        }}
+                        transition={{ type: "spring", damping: 30, stiffness: 200 }}
+                    />
+                </>
+            );
+        };
+
+        const ScrollyCanvas = ({ scrollYProgress }) => {
+            const canvasRef = useRef(null);
+            const [images, setImages] = useState([]);
+            const [loaded, setLoaded] = useState(false);
+
+            useEffect(() => {
+                const loadedImages = [];
+                let loadCount = 0;
+                frameImages.forEach((src) => {
+                    const img = new Image();
+                    img.src = src;
+                    img.onload = () => {
+                        loadCount++;
+                        if (loadCount === frameImages.length) setLoaded(true);
+                    };
+                    loadedImages.push(img);
+                });
+                setImages(loadedImages);
+            }, []);
+
+            useMotionValueEvent(scrollYProgress, "change", (latest) => {
+                const canvas = canvasRef.current;
+                if (!canvas || !loaded || images.length === 0) return;
+
+                const ctx = canvas.getContext("2d");
+                const frameIndex = Math.min(TOTAL_FRAMES - 1, Math.floor(latest * TOTAL_FRAMES));
+                const img = images[frameIndex];
+
+                if (img) {
+                    // High DPI Support
+                    const dpr = window.devicePixelRatio || 1;
+                    canvas.width = window.innerWidth * dpr;
+                    canvas.height = window.innerHeight * dpr;
+                    const hRatio = canvas.width / img.width;
+                    const vRatio = canvas.height / img.height;
+                    // Mobile (portrait) optimization: 
+                    // Use hRatio (fit width) if mobile to prevent cropping sides. 
+                    // Use Math.max (cover) for desktop.
+                    const ratio = Math.max(hRatio, vRatio);
+
+                    const centerShift_x = (canvas.width - img.width * ratio) / 2;
+                    const centerShift_y = (canvas.height - img.height * ratio) / 2;
+
+                    // Clear with black background to handle letterboxing smoothly
+                    ctx.fillStyle = "#050505";
+                    ctx.fillRect(0, 0, canvas.width, canvas.height);
+
+                    ctx.drawImage(img, 0, 0, img.width, img.height, centerShift_x, centerShift_y, img.width * ratio, img.height * ratio);
+                }
+            });
+
+            return (
+                <canvas ref={canvasRef} className="fixed top-0 left-0 w-full h-full object-cover z-0" style={{ width: '100%', height: '100%' }} />
+            );
+        };
+
+        const ElasticText = ({ children, className, delay = 0 }) => {
+            return (
+                <motion.div
+                    initial={{ y: 50, opacity: 0, rotateX: 10 }}
+                    whileInView={{ y: 0, opacity: 1, rotateX: 0 }}
+                    viewport={{ once: true, margin: "-10%" }}
+                    transition={{ type: "spring", stiffness: 60, damping: 20, delay: delay }}
+                    className={className}
+                >
+                    {children}
+                </motion.div>
+            );
+        };
+
+        // --- Sections ---
+
+        const HeroContent = () => {
+            return (
+                <div id="home" className="h-screen w-full flex flex-col justify-center items-center text-center z-10 relative pointer-events-none px-4">
+                    <motion.div
+                        initial={{ opacity: 0, y: -20 }}
+                        animate={{ opacity: 1, y: 0 }}
+                        transition={{ duration: 1, delay: 0.5 }}
+                        className="flex items-center gap-2 mb-6 px-4 py-2 bg-white/5 backdrop-blur-md rounded-full border border-white/10"
+                    >
+                        <span className="w-2 h-2 rounded-full bg-brand-gold animate-pulse"></span>
+                        <span className="text-[10px] uppercase tracking-[0.2em] text-gray-200 font-medium">Free 20-Min Consultation • Same-Day WhatsApp Reply</span>
+                    </motion.div>
+
+                    <motion.h1
+                        initial={{ scale: 0.9, opacity: 0, y: 50 }}
+                        animate={{ scale: 1, opacity: 1, y: 0 }}
+                        transition={{ duration: 1, ease: "circOut" }}
+                        className="text-2xl sm:text-4xl md:text-5xl lg:text-7xl font-display font-bold text-white leading-none tracking-tighter mix-blend-difference"
+                    >
+                        Warangal & Hyderabad's Trusted Wedding & Corporate Photography Team
+                        <span className="hidden">Wedding Photographer Hyderabad</span>
+                    </motion.h1>
+
+                    <motion.p
+                        initial={{ opacity: 0 }}
+                        animate={{ opacity: 1 }}
+                        transition={{ duration: 1.5, delay: 0.8 }}
+                        className="mt-6 text-brand-gold font-sans text-xs md:text-sm tracking-widest md:tracking-[0.3em] uppercase w-full px-4 break-words"
+                    >
+                        Candid weddings, cinematic films, corporate events, baby shoots & premium brand visuals <br />
+                        <span className="text-gray-400 text-[10px] mt-4 block leading-relaxed">Serving Gachibowli • Kondapur • Madhapur • Jubilee Hills • Secunderabad • Warangal</span>
+                    </motion.p>
+
+                    <motion.div
+                        initial={{ opacity: 0, y: 20 }}
+                        animate={{ opacity: 1, y: 0 }}
+                        transition={{ duration: 1, delay: 1 }}
+                        className="mt-8 flex flex-col sm:flex-row gap-3 justify-center items-center pointer-events-auto"
+                    >
+                        <a href="https://wa.me/919573357883?text=Hi%20BJ%20Media%20Works%2C%20I%20would%20like%20a%20free%20consultation." className="bg-brand-gold text-black px-6 py-3 rounded-full font-semibold text-sm uppercase tracking-[0.2em] hover:bg-white transition-colors">Check Availability</a>
+                        <a href="#gallery" className="border border-white/20 px-6 py-3 rounded-full text-white text-sm uppercase tracking-[0.2em] hover:border-brand-gold hover:text-brand-gold transition-colors">View Portfolio</a>
+                    </motion.div>
+
+                    <motion.div
+                        initial={{ opacity: 0, y: 20 }}
+                        animate={{ opacity: 1, y: 0 }}
+                        transition={{ duration: 1, delay: 1.2 }}
+                        className="mt-8 grid grid-cols-2 md:grid-cols-4 gap-3 max-w-4xl w-full pointer-events-auto"
+                    >
+                        {[
+                            { value: '1.5K', label: 'Events Covered' },
+                            { value: '4.9/5', label: 'Client Trust' },
+                            { value: '6', label: 'Years Experience' },
+                            { value: 'Free', label: 'Consultation' }
+                        ].map((stat, i) => (
+                            <div key={i} className="rounded-2xl border border-white/10 bg-black/35 backdrop-blur-md px-4 py-3">
+                                <div className="text-brand-gold font-display text-xl font-bold">{stat.value}</div>
+                                <div className="text-[10px] uppercase tracking-[0.2em] text-gray-400 mt-1">{stat.label}</div>
+                            </div>
+                        ))}
+                    </motion.div>
+
+                    <motion.div
+                        animate={{ y: [0, 10, 0] }}
+                        transition={{ repeat: Infinity, duration: 2 }}
+                        className="absolute bottom-10 text-white/50 text-[10px] uppercase tracking-widest"
+                    >
+                        Scroll to Explore
+                    </motion.div>
+                </div>
+            );
+        };
+
+        const StoryContent = () => {
+            return (
+                <div className="h-screen w-full flex items-center justify-end px-6 md:px-24 z-10 relative pointer-events-none">
+                    <div className="max-w-xl text-right md:pr-20">
+                        <ElasticText className="text-3xl sm:text-5xl md:text-7xl font-display font-bold text-white mb-8 leading-tight">
+                            Capturing the<br /><span className="text-gradient-gold italic">Soul of India.</span>
+                        </ElasticText>
+                        <ElasticText delay={0.2} className="text-sm md:text-base font-sans text-brand-muted leading-relaxed ml-auto max-w-md">
+                            We rely on creating cinematic wedding films and timeless portraits. From the grandeur of an Indian wedding to the quiet intimacy of a baby shoot, we bring a cinematic perspective to every frame.
+                        </ElasticText>
+                    </div>
+                </div>
+            );
+        };
+
+        const AboutFounderContent = () => {
+            const [selectedImage, setSelectedImage] = useState(null);
+
+            useEffect(() => {
+                document.body.style.overflow = selectedImage ? "hidden" : "";
+                return () => {
+                    document.body.style.overflow = "";
+                };
+            }, [selectedImage]);
+
+            return (
+                <>
+                    <div className="min-h-screen w-full flex items-center justify-start px-4 sm:px-6 md:px-24 z-10 relative pointer-events-auto py-16 md:py-0">
+                        <div className="max-w-xl w-full text-left bg-black/40 backdrop-blur-md p-6 sm:p-8 md:p-10 border-l-2 border-brand-gold pointer-events-auto">
+                            <ElasticText className="text-xs font-bold uppercase tracking-[0.25em] text-brand-gold mb-4">
+                                The Founder
+                            </ElasticText>
+                            <ElasticText delay={0.1} className="flex flex-col sm:flex-row items-start sm:items-center gap-4 mb-6">
+                                <button
+                                    type="button"
+                                    onClick={() => setSelectedImage("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSIdFxsTPs6T-WSBZDMGKbOB-1EQN_Gwny2pJGp1BY3Pw&s=10?auto=compress&cs=tinysrgb&w=200")}
+                                    className="w-24 h-24 sm:w-28 sm:h-28 md:w-36 md:h-36 rounded-full overflow-hidden border-2 border-brand-gold flex-shrink-0 cursor-zoom-in hover:scale-105 transition-transform pointer-events-auto"
+                                >
+                                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSIdFxsTPs6T-WSBZDMGKbOB-1EQN_Gwny2pJGp1BY3Pw&s=10?auto=compress&cs=tinysrgb&w=200" alt="Bijja Jayanth" className="w-full h-full object-cover" />
+                                </button>
+                                <span className="text-3xl sm:text-4xl md:text-5xl font-display text-white">Bijja Jayanth</span>
+                            </ElasticText>
+                            <ElasticText delay={0.2} className="text-sm font-sans text-gray-300 leading-relaxed mb-6">
+                                A creative powerhouse based in <b>Warangal & Hyderabad</b>. Believing in the power of visual storytelling, we craft memories that look like cinema. Leading the industry in Telangana & Andhra Pradesh.
+                            </ElasticText>
+                            <ElasticText delay={0.3} className="flex flex-wrap gap-3">
+                                {["Premium Albums", "4K Films", "Drone Coverage"].map((tag, i) => (
+                                    <span key={i} className="text-[10px] uppercase tracking-wider border border-white/20 px-3 py-1 rounded-full text-white/70">{tag}</span>
+                                ))}
+                            </ElasticText>
+                        </div>
+                    </div>
+
+                    <AnimatePresence>
+                        {selectedImage && (
+                            <motion.div
+                                initial={{ opacity: 0 }}
+                                animate={{ opacity: 1 }}
+                                exit={{ opacity: 0 }}
+                                onClick={() => setSelectedImage(null)}
+                                className="fixed inset-0 z-[200] flex items-center justify-center bg-black/85 px-4 py-6 backdrop-blur-sm"
+                            >
+                                <motion.div
+                                    initial={{ scale: 0.95, y: 20 }}
+                                    animate={{ scale: 1, y: 0 }}
+                                    exit={{ scale: 0.95, y: 20 }}
+                                    onClick={(e) => e.stopPropagation()}
+                                    className="relative w-full max-w-3xl max-h-[90vh] rounded-2xl border border-white/10 bg-zinc-950/90 p-2 shadow-2xl shadow-black/70"
+                                >
+                                    <button
+                                        type="button"
+                                        onClick={() => setSelectedImage(null)}
+                                        className="absolute right-3 top-3 z-10 rounded-full border border-white/15 bg-black/60 px-3 py-2 text-sm text-white transition hover:bg-white/10"
+                                    >
+                                        Cancel
+                                    </button>
+                                    <img src={selectedImage} alt="Founder preview" className="w-full h-auto max-h-[80vh] object-contain rounded-xl" />
+                                </motion.div>
+                            </motion.div>
+                        )}
+                    </AnimatePresence>
+                </>
+            );
+        };
+
+        const ConversionBanner = () => {
+            return (
+                <section className="py-16 md:py-24 px-4 md:px-6 relative z-10 bg-gradient-to-br from-zinc-950 via-black to-zinc-900 border-t border-white/5">
+                    <div className="max-w-6xl mx-auto grid lg:grid-cols-[1.1fr_0.9fr] gap-8 items-center">
+                        <div>
+                            <span className="text-brand-gold text-xs font-bold uppercase tracking-[0.25em]">High-Intent Offer</span>
+                            <h3 className="font-display text-3xl md:text-4xl text-white mt-4">Get a free 20-minute consultation and a package recommendation within minutes.</h3>
+                            <p className="text-gray-400 mt-4 leading-relaxed text-sm max-w-2xl">We help you shortlist the right package, check date availability, and plan the shoot without the usual back-and-forth.</p>
+                            <ul className="mt-6 space-y-3 text-sm text-gray-300">
+                                <li className="flex gap-3"><i className="fa-solid fa-circle-check text-brand-gold mt-1"></i><span>Package suggestions tailored to your budget and event type</span></li>
+                                <li className="flex gap-3"><i className="fa-solid fa-circle-check text-brand-gold mt-1"></i><span>Quick availability check for wedding and corporate dates</span></li>
+                                <li className="flex gap-3"><i className="fa-solid fa-circle-check text-brand-gold mt-1"></i><span>Venue, timeline, and delivery guidance from day one</span></li>
+                            </ul>
+                        </div>
+                        <div className="bg-zinc-900/70 border border-brand-gold/20 rounded-3xl p-6 md:p-8">
+                            <div className="text-brand-gold text-xs uppercase tracking-[0.25em] font-bold">Book Your Shoot</div>
+                            <div className="mt-4 text-white font-display text-2xl">Tell us about your event and we’ll guide you next.</div>
+                            <div className="mt-6 flex flex-col gap-3">
+                                <a href="https://wa.me/919573357883?text=Hi%20BJ%20Media%20Works%2C%20I%20want%20a%20free%20consultation." className="w-full text-center bg-brand-gold text-black py-3 rounded-full font-semibold uppercase tracking-[0.2em] text-sm hover:bg-white transition-colors">WhatsApp Us</a>
+                                <a href="#contact" className="w-full text-center border border-white/20 text-white py-3 rounded-full font-semibold uppercase tracking-[0.2em] text-sm hover:border-brand-gold hover:text-brand-gold transition-colors">Send Enquiry</a>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            );
+        };
+
+        const ServicesGrid = () => {
+            const [selectedImage, setSelectedImage] = useState(null);
+
+            useEffect(() => {
+                document.body.style.overflow = selectedImage ? "hidden" : "";
+                return () => {
+                    document.body.style.overflow = "";
+                };
+            }, [selectedImage]);
+
+            return (
+                <>
+                    <section id="services" className="py-20 md:py-32 px-4 md:px-6 relative z-10 bg-brand-dark pointer-events-auto">
+                        <div className="max-w-7xl mx-auto">
+                            <ElasticText className="text-left mb-12 md:mb-16">
+                                <span className="font-sans text-brand-gold tracking-[0.2em] uppercase text-xs font-bold mb-2 block">Our Expertise</span>
+                                <h3 className="font-display text-4xl md:text-6xl text-white">Crafted for <span className="italic text-brand-gold">Celebrations</span></h3>
+                            </ElasticText>
+
+                            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                                {servicesData.map((item, i) => (
+                                    <motion.div
+                                        key={i}
+                                        initial={{ opacity: 0, y: 50 }}
+                                        whileInView={{ opacity: 1, y: 0 }}
+                                        viewport={{ once: true }}
+                                        transition={{ delay: i * 0.1 }}
+                                        className="group bg-zinc-900 rounded-3xl p-4 md:p-5 flex flex-col hover:bg-zinc-800 transition-colors duration-300 border border-white/5"
+                                    >
+                                        <div className="relative aspect-[3/4] sm:aspect-[4/5] overflow-hidden rounded-2xl mb-6">
+                                            <div className="absolute inset-0 bg-brand-gold/10 opacity-0 group-hover:opacity-100 transition-opacity z-10 duration-500 mix-blend-overlay pointer-events-none"></div>
+                                            <div className="absolute top-3 right-3 z-20 bg-black/60 backdrop-blur-md px-3 py-1 text-[10px] font-bold uppercase tracking-wider text-white rounded-md border border-white/10 pointer-events-none">
+                                                {item.tag}
+                                            </div>
+                                            <div
+                                                role="button"
+                                                tabIndex={0}
+                                                aria-label={`Open preview for ${item.title}`}
+                                                onClick={(e) => {
+                                                    e.preventDefault();
+                                                    e.stopPropagation();
+                                                    setSelectedImage(item.image);
+                                                }}
+                                                onKeyDown={(e) => {
+                                                    if (e.key === 'Enter' || e.key === ' ') {
+                                                        e.preventDefault();
+                                                        e.stopPropagation();
+                                                        setSelectedImage(item.image);
+                                                    }
+                                                }}
+                                                className="w-full h-full cursor-zoom-in pointer-events-auto relative z-20"
+                                            >
+                                                <img src={item.image} alt={item.alt} className="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-1000 ease-out" />
+                                            </div>
+                                        </div>
+
+                                        <div className="flex flex-col flex-grow">
+                                            <h4 className="font-display text-2xl text-white mb-3">{item.title}</h4>
+                                            <p className="font-sans text-xs text-gray-400 leading-relaxed mb-6 line-clamp-3">
+                                                {item.description}
+                                            </p>
+
+                                            <a href={item.link} className="mt-auto pt-4 flex items-center gap-2 text-brand-gold text-[10px] font-bold uppercase tracking-widest group-hover:gap-3 transition-all">
+                                                <span>Explore</span>
+                                                <i className="fa-solid fa-arrow-right"></i>
+                                            </a>
+                                        </div>
+                                    </motion.div>
+                                ))}
+                            </div>
+                        </div>
+                    </section>
+
+                    <AnimatePresence>
+                        {selectedImage && (
+                            <motion.div
+                                initial={{ opacity: 0 }}
+                                animate={{ opacity: 1 }}
+                                exit={{ opacity: 0 }}
+                                onClick={() => setSelectedImage(null)}
+                                className="fixed inset-0 z-[200] flex items-center justify-center bg-black/85 px-4 py-6 backdrop-blur-sm"
+                            >
+                                <motion.div
+                                    initial={{ scale: 0.95, y: 20 }}
+                                    animate={{ scale: 1, y: 0 }}
+                                    exit={{ scale: 0.95, y: 20 }}
+                                    onClick={(e) => e.stopPropagation()}
+                                    className="relative w-full max-w-4xl max-h-[90vh] rounded-2xl border border-white/10 bg-zinc-950/90 p-2 shadow-2xl shadow-black/70"
+                                >
+                                    <button
+                                        type="button"
+                                        onClick={() => setSelectedImage(null)}
+                                        className="absolute right-3 top-3 z-10 rounded-full border border-white/15 bg-black/60 px-3 py-2 text-sm text-white transition hover:bg-white/10"
+                                    >
+                                        Cancel
+                                    </button>
+                                    <img src={selectedImage} alt="Expertise preview" className="w-full h-auto max-h-[80vh] object-contain rounded-xl" />
+                                </motion.div>
+                            </motion.div>
+                        )}
+                    </AnimatePresence>
+                </>
+            );
+        };
+
+
+
+        const HorizontalGallery = () => {
+            const targetRef = useRef(null);
+            const [selectedImage, setSelectedImage] = useState(null);
+
+            const { scrollYProgress } = useScroll({ target: targetRef });
+            const x = useTransform(scrollYProgress, [0, 1], ["0%", "-60%"]);
+
+            useEffect(() => {
+                document.body.style.overflow = selectedImage ? "hidden" : "";
+                return () => {
+                    document.body.style.overflow = "";
+                };
+            }, [selectedImage]);
+
+            const openImageModal = (src) => setSelectedImage(src);
+            const closeImageModal = () => setSelectedImage(null);
+
+            return (
+                <>
+                    <div id="gallery" ref={targetRef} className="h-[300vh] relative bg-black z-20">
+                        <div className="sticky top-0 h-screen flex items-center overflow-hidden">
+                            <motion.div style={{ x }} className="flex gap-16 pl-20 pr-20 items-center">
+                                <div className="shrink-0 w-[40vw] md:w-[25vw]">
+                                    <h2 className="font-display text-4xl sm:text-6xl md:text-8xl leading-none text-white">
+                                        Visual<br /><span className="italic text-brand-gold">Poetry</span>
+                                    </h2>
+                                    <p className="mt-8 text-gray-400 text-sm max-w-xs leading-relaxed font-sans">
+                                        A curation of our finest frames. Every photograph is a lifetime treasure.
+                                    </p>
+                                </div>
+
+                                {galleryImages.map((src, i) => (
+                                    <div
+                                        key={i}
+                                        onClick={() => openImageModal(src)}
+                                        className="shrink-0 w-[70vw] md:w-[40vw] aspect-[3/4] md:aspect-video bg-zinc-900 relative group overflow-hidden hover-target rounded-sm cursor-zoom-in"
+                                    >
+                                        <img
+                                            src={src}
+                                            alt={`Gallery preview ${i + 1}`}
+                                            className="w-full h-full object-cover opacity-80 group-hover:opacity-100 transition-all duration-700 hover:scale-105"
+                                            loading="lazy"
+                                        />
+                                        <div className="absolute inset-0 border border-white/10 pointer-events-none"></div>
+                                        <div className="absolute inset-0 bg-black/20 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
+                                            <span className="text-white text-xs font-semibold uppercase tracking-[0.3em]">View</span>
+                                        </div>
+                                    </div>
+                                ))}
+                            </motion.div>
+                        </div>
+                    </div>
+
+                    <AnimatePresence>
+                        {selectedImage && (
+                            <motion.div
+                                initial={{ opacity: 0 }}
+                                animate={{ opacity: 1 }}
+                                exit={{ opacity: 0 }}
+                                onClick={closeImageModal}
+                                className="fixed inset-0 z-[200] flex items-center justify-center bg-black/85 px-4 py-6 backdrop-blur-sm"
+                            >
+                                <motion.div
+                                    initial={{ scale: 0.95, y: 20 }}
+                                    animate={{ scale: 1, y: 0 }}
+                                    exit={{ scale: 0.95, y: 20 }}
+                                    onClick={(e) => e.stopPropagation()}
+                                    className="relative w-full max-w-5xl max-h-[90vh] rounded-2xl border border-white/10 bg-zinc-950/90 p-2 shadow-2xl shadow-black/70"
+                                >
+                                    <button
+                                        type="button"
+                                        onClick={closeImageModal}
+                                        className="absolute right-3 top-3 z-10 rounded-full border border-white/15 bg-black/60 px-3 py-2 text-sm text-white transition hover:bg-white/10"
+                                    >
+                                        Cancel
+                                    </button>
+                                    <img
+                                        src={selectedImage}
+                                        alt="Expanded gallery preview"
+                                        className="w-full h-auto max-h-[80vh] object-contain rounded-xl"
+                                    />
+                                </motion.div>
+                            </motion.div>
+                        )}
+                    </AnimatePresence>
+                </>
+            );
+
+        };
+
+
+
+        const ClientTicker = () => {
+            const clients = [
+                "B.J. Media Academy",
+                "SR Educational Institute",
+                "Greenwood High School"
+            ];
+
+            return (
+                <section className="py-20 md:py-24 bg-black relative z-20 border-t border-white/5">
+                    <div className="max-w-6xl mx-auto px-4 md:px-6 mb-10 md:mb-12">
+                        <div className="text-center">
+                            <span className="text-brand-gold text-xs font-bold uppercase tracking-[0.25em]">Featured Work</span>
+                            <h2 className="font-display text-4xl text-white mt-4">Our Clients</h2>
+                            <p className="text-gray-400 mt-3 text-sm max-w-2xl mx-auto">Trusted institutions and memorable celebrations we’ve helped bring to life.</p>
+                        </div>
+                    </div>
+                    <div className="overflow-hidden relative">
+                        <div className="absolute inset-y-0 left-0 w-20 sm:w-28 md:w-32 bg-gradient-to-r from-black to-transparent z-10 pointer-events-none"></div>
+                        <div className="absolute inset-y-0 right-0 w-20 sm:w-28 md:w-32 bg-gradient-to-l from-black to-transparent z-10 pointer-events-none"></div>
+
+                        <div className="flex">
+                            <motion.div
+                                className="flex gap-4 sm:gap-6 md:gap-8 pr-4 sm:pr-6 md:pr-8 items-center whitespace-nowrap"
+                                animate={{ x: "-50%" }}
+                                transition={{ repeat: Infinity, duration: 22, ease: "linear" }}
+                            >
+                                {[...clients, ...clients].map((client, i) => (
+                                    <div
+                                        key={i}
+                                        className="min-w-[180px] sm:min-w-[220px] md:min-w-[260px] px-4 sm:px-5 md:px-6 py-3 sm:py-4 rounded-xl border border-white/10 bg-transparent flex items-center justify-center text-center"
+                                    >
+                                        <span className="text-sm sm:text-base md:text-lg font-semibold tracking-[0.2em] uppercase text-white/90">
+                                            {client}
+                                        </span>
+                                    </div>
+                                ))}
+                            </motion.div>
+                        </div>
+                    </div>
+                </section>
+            );
+        };
+
+        const Testimonials = () => {
+            return (
+                <section className="py-20 md:py-32 bg-zinc-900 px-4 md:px-6 relative z-20">
+                    <div className="max-w-6xl mx-auto">
+                        <div className="text-center mb-20">
+                            <span className="text-brand-gold text-xs font-bold uppercase tracking-[0.25em]">Social Proof</span>
+                            <h2 className="font-display text-4xl text-white mt-4">Why families and brands trust us</h2>
+                            <p className="text-gray-400 mt-4 text-sm max-w-2xl mx-auto">From intimate weddings to corporate launches, our work earns trust through consistency, responsiveness, and premium execution.</p>
+                        </div>
+                        <div className="grid md:grid-cols-3 gap-8">
+                            {testimonials.map((t, i) => (
+                                <motion.div
+                                    key={i}
+                                    initial={{ opacity: 0, y: 20 }}
+                                    whileInView={{ opacity: 1, y: 0 }}
+                                    viewport={{ once: true }}
+                                    transition={{ delay: i * 0.1 }}
+                                    className="bg-black/40 border border-white/5 p-6 md:p-8 relative rounded-lg"
+                                >
+                                    <i className="fa-solid fa-quote-left text-brand-gold/20 text-4xl absolute top-6 left-6"></i>
+                                    <p className="relative z-10 text-gray-300 font-sans text-sm leading-loose mb-6 pt-4 italic">"{t.quote}"</p>
+                                    <div className="border-t border-white/5 pt-4">
+                                        <div className="font-display font-bold text-white text-lg">{t.name}</div>
+                                        <div className="text-[10px] uppercase tracking-widest text-brand-muted">{t.role}</div>
+                                    </div>
+                                </motion.div>
+                            ))}
+                        </div>
+                    </div>
+                </section>
+            );
+        };
+
+        const PricingSection = () => {
+            const scrollContainerRef = useRef(null);
+
+            const scroll = (direction) => {
+                if (scrollContainerRef.current) {
+                    const scrollAmount = window.innerWidth * 0.85; // Scroll one card width
+                    scrollContainerRef.current.scrollBy({
+                        left: direction === 'left' ? -scrollAmount : scrollAmount,
+                        behavior: 'smooth'
+                    });
+                }
+            };
+
+            return (
+                <section id="pricing" className="py-20 md:py-32 bg-brand-black px-4 md:px-6 relative z-20 border-t border-white/5">
+                    <div className="max-w-7xl mx-auto relative group"> {/* Group for arrow hover visibility if needed */}
+                        <div className="text-center mb-12 md:mb-20">
+                            <span className="text-brand-gold text-xs font-bold uppercase tracking-[0.25em]">Pricing Expectation</span>
+                            <h2 className="font-display text-4xl md:text-6xl text-white mt-4">Simple packages with <span className="italic text-gray-500">clear starting points</span></h2>
+                            <p className="text-gray-400 mt-4 text-sm max-w-lg mx-auto">Every package is designed to filter low-intent enquiries and help serious clients move faster.</p>
+                        </div>
+
+                        {/* Mobile Navigation Arrows */}
+                        <div className="md:hidden absolute top-[60%] -translate-y-1/2 left-0 right-0 flex justify-between px-2 pointer-events-none z-30">
+                            <button
+                                onClick={() => scroll('left')}
+                                className="pointer-events-auto w-10 h-10 rounded-full bg-black/60 backdrop-blur-md border border-white/10 flex items-center justify-center text-white active:scale-95 transition-all shadow-lg"
+                                aria-label="Previous Package"
+                            >
+                                <i className="fa-solid fa-chevron-left"></i>
+                            </button>
+                            <button
+                                onClick={() => scroll('right')}
+                                className="pointer-events-auto w-10 h-10 rounded-full bg-brand-gold text-black border border-brand-gold flex items-center justify-center active:scale-95 transition-all shadow-lg"
+                                aria-label="Next Package"
+                            >
+                                <i className="fa-solid fa-chevron-right"></i>
+                            </button>
+                        </div>
+
+                        {/* Scroll Container */}
+                        {/* added pt-16 and md:overflow-visible to fix top tag clipping on all devices */}
+                        <div
+                            ref={scrollContainerRef}
+                            className="flex md:grid md:grid-cols-2 lg:grid-cols-3 gap-8 items-start overflow-x-auto md:overflow-visible snap-x snap-mandatory pt-16 pb-12 md:py-10 px-4 md:px-0 -mx-4 md:mx-0 scrollbar-hide scroll-smooth"
+                        >
+                            {pricingData.map((pkg, i) => (
+                                <motion.div
+                                    key={i}
+                                    initial={{ opacity: 0, y: 30 }}
+                                    whileInView={{ opacity: 1, y: 0 }}
+                                    viewport={{ once: true }}
+                                    transition={{ delay: i * 0.15 }}
+                                    className={`relative p-8 rounded-2xl border flex-shrink-0 w-[85vw] md:w-auto snap-center ${pkg.highlight ? 'border-brand-gold bg-brand-gold/5 transform lg:-translate-y-4 shadow-[0_0_30px_rgba(251,191,36,0.1)]' : 'border-white/10 bg-zinc-900/40'
+                                        } flex flex-col h-full hover:border-brand-gold/50 transition-colors duration-300 mt-0`}
+                                >
+                                    {pkg.highlight && (
+                                        <div className="absolute top-0 left-1/2 transform -translate-x-1/2 -translate-y-1/2 bg-brand-gold text-black text-[10px] md:text-xs uppercase font-bold tracking-widest px-4 py-1 md:px-6 md:py-2 rounded-full whitespace-nowrap z-20 shadow-lg border border-yellow-400">
+                                            Most Premium
+                                        </div>
+                                    )}
+
+                                    {/* Header */}
+                                    <div className="mb-8 text-center">
+                                        <h3 className={`font-display text-2xl ${pkg.highlight ? 'text-brand-gold' : 'text-white'}`}>{pkg.title}</h3>
+                                        {/* <p className="text-[10px] uppercase tracking-widest text-gray-500 mt-2">{pkg.subtitle}</p> */}
+                                        <div className="mt-6 mb-2">
+                                            <span className="text-3xl font-sans font-bold text-white">{pkg.price}</span>
+                                        </div>
+                                    </div>
+
+                                    {/* Features */}
+                                    <div className="space-y-4 mb-8 flex-grow font-sans text-sm text-gray-300">
+                                        <div className="flex gap-3">
+                                            <i className="fa-regular fa-clock text-brand-gold/70 mt-1"></i>
+                                            <div>
+                                                <strong className="text-white block text-xs uppercase tracking-wider mb-1">Coverage</strong>
+                                                <span className="text-gray-400">{pkg.inclusions.coverage}</span>
+                                            </div>
+                                        </div>
+                                        <div className="flex gap-3">
+                                            <i className="fa-solid fa-users-viewfinder text-brand-gold/70 mt-1"></i>
+                                            <div>
+                                                <strong className="text-white block text-xs uppercase tracking-wider mb-1">Crew</strong>
+                                                <span className="text-gray-400">{pkg.inclusions.crew}</span>
+                                            </div>
+                                        </div>
+                                        {pkg.inclusions.tech && (
+                                            <div className="flex gap-3">
+                                                <i className="fa-solid fa-drone text-brand-gold/70 mt-1"></i>
+                                                <div>
+                                                    <strong className="text-white block text-xs uppercase tracking-wider mb-1">Tech</strong>
+                                                    <span className="text-gray-400">{pkg.inclusions.tech}</span>
+                                                </div>
+                                            </div>
+                                        )}
+                                        <div className="flex gap-3">
+                                            <i className="fa-solid fa-compact-disc text-brand-gold/70 mt-1"></i>
+                                            <div>
+                                                <strong className="text-white block text-xs uppercase tracking-wider mb-1">Deliverables</strong>
+                                                <span className="text-gray-400">{pkg.inclusions.deliverables}</span>
+                                            </div>
+                                        </div>
+                                        {pkg.inclusions.bonus && (
+                                            <div className="flex gap-3 p-3 bg-brand-gold/10 rounded-lg border border-brand-gold/20">
+                                                <i className="fa-solid fa-gift text-brand-gold mt-1"></i>
+                                                <div>
+                                                    <strong className="text-white block text-xs uppercase tracking-wider mb-1">Bonus</strong>
+                                                    <span className="text-brand-gold">{pkg.inclusions.bonus}</span>
+                                                </div>
+                                            </div>
+                                        )}
+                                        {pkg.inclusions.exclusions && (
+                                            <div className="flex gap-3 opacity-60">
+                                                <i className="fa-solid fa-ban text-red-400 mt-1"></i>
+                                                <div>
+                                                    <span className="text-gray-500 italic">{pkg.inclusions.exclusions}</span>
+                                                </div>
+                                            </div>
+                                        )}
+                                    </div>
+
+                                    {/* CTA */}
+                                    <a href="https://wa.me/919573357883?text=Hi%20BJ%20Media%20Works%2C%20I%20would%20like%20to%20check%20availability%20for%20my%20event." className={`w-full py-3 text-center text-xs font-bold uppercase tracking-[0.2em] rounded border transition-all duration-300 ${pkg.highlight
+                                        ? 'bg-brand-gold text-black border-brand-gold hover:bg-transparent hover:text-brand-gold'
+                                        : 'border-white/20 text-white hover:bg-white hover:text-black'
+                                        }`}>
+                                        Check Availability
+                                    </a>
+                                </motion.div>
+                            ))}
+                        </div>
+                    </div>
+                </section>
+            );
+        };
+
+        const FAQSection = () => {
+            const faqs = [
+                { q: "Do you travel for destination weddings?", a: "Yes! We love traveling. We cover weddings all across Telangana, Andhra Pradesh, and India. Travel and stay charges are extra." },
+                { q: "How much do you charge?", a: "Our pricing is premium and value-based. We offer customized packages starting from basic coverage to high-end cinematic experiences. Contact us for a quote!" },
+                { q: "When will we get the photos and videos?", a: "We embrace a fast-delivery model. Highlight reels in 1-2 weeks, and full deliverables within 4-6 weeks." },
+                { q: "Do you provide drone coverage?", a: "Absolutely. We are certified drone operators and include aerial shots in our cinematic packages." }
+            ];
+
+            return (
+                <section className="py-20 px-4 md:px-6 bg-brand-black relative z-20 border-t border-white/5">
+                    <div className="max-w-4xl mx-auto">
+                        <div className="text-center mb-16">
+                            <span className="text-brand-gold text-xs font-bold uppercase tracking-[0.25em]">Q&A</span>
+                            <h2 className="font-display text-4xl text-white mt-4">Common Questions</h2>
+                        </div>
+                        <div className="grid gap-8">
+                            {faqs.map((f, i) => (
+                                <motion.div
+                                    key={i}
+                                    initial={{ opacity: 0, y: 10 }}
+                                    whileInView={{ opacity: 1, y: 0 }}
+                                    viewport={{ once: true }}
+                                    className="bg-zinc-900/50 border border-white/5 p-6 rounded-lg"
+                                >
+                                    <h3 className="text-xl font-display text-white mb-2">{f.q}</h3>
+                                    <p className="text-gray-400 font-sans text-sm leading-relaxed">{f.a}</p>
+                                </motion.div>
+                            ))}
+                        </div>
+                    </div>
+                </section>
+            );
+        };
+
+        const ContactFooter = () => {
+            const [formData, setFormData] = useState({
+                name: '',
+                email: '',
+                phone: '',
+                date: '',
+                service: 'Wedding Photography',
+                message: '',
+                honeypot: '' // Anti-bot field
+            });
+            const [status, setStatus] = useState({ variant: '', text: '' });
+            const [isSubmitting, setIsSubmitting] = useState(false);
+            const [showPopup, setShowPopup] = useState(false);
+
+            const sanitizeInput = (input) => {
+                // Remove potential XSS vectors like <script>, javascript:, etc.
+                return input.replace(/<[^>]*>/g, '').replace(/javascript:/gi, '').trim();
+            };
+
+            const sanitizeEmail = (email) => {
+                return email.trim().replace(/[\r\n]/g, '').replace(/["'<>]/g, '');
+            };
+
+            const handleChange = (e) => {
+                const { name, value } = e.target;
+                setFormData(prev => ({ ...prev, [name]: value }));
+            };
+
+            const validateInput = () => {
+                const nameRegex = /^[a-zA-Z\s.']+$/;
+                const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+                const phoneRegex = /^\d{10}$/;
+
+                if (!emailRegex.test(formData.email)) {
+                    setStatus({ variant: 'error', text: 'Please enter a valid email address.' });
+                    setShowPopup(true);
+                    return false;
+                }
+                if (!nameRegex.test(formData.name)) {
+                    setStatus({ variant: 'error', text: 'Please enter a valid name (letters only).' });
+                    setShowPopup(true);
+                    return false;
+                }
+                if (formData.name.length < 2) {
+                    setStatus({ variant: 'error', text: 'Name is too short.' });
+                    setShowPopup(true);
+                    return false;
+                }
+                if (!phoneRegex.test(formData.phone)) {
+                    setStatus({ variant: 'error', text: 'Please enter a valid 10-digit phone number.' });
+                    setShowPopup(true);
+                    return false;
+                }
+                if (formData.message.length < 10) {
+                    setStatus({ variant: 'error', text: 'Message is too short. Please describe your request.' });
+                    setShowPopup(true);
+                    return false;
+                }
+                if (formData.message.length > 1000) {
+                    setStatus({ variant: 'error', text: 'Message is too long (max 1000 characters).' });
+                    setShowPopup(true);
+                    return false;
+                }
+                if (/[<>]/.test(formData.message)) {
+                    setStatus({ variant: 'error', text: 'Message contains invalid characters.' });
+                    setShowPopup(true);
+                    return false;
+                }
+                return true;
+            };
+
+            const handleSubmit = async (e) => {
+                e.preventDefault();
+                setStatus({ variant: '', text: '' });
+                setShowPopup(false);
+
+                if (formData.honeypot) {
+                    console.warn('Bot detected.');
+                    setStatus({ variant: 'error', text: 'Submission blocked.' });
+                    setShowPopup(true);
+                    return;
+                }
+
+                if (!validateInput()) return;
+
+                setIsSubmitting(true);
+
+                const cleanData = {
+                    name: sanitizeInput(formData.name),
+                    email: sanitizeEmail(formData.email),
+                    phone: formData.phone,
+                    date: formData.date,
+                    service: formData.service,
+                    message: sanitizeInput(formData.message),
+                    honeypot: formData.honeypot
+                };
+
+                try {
+                    const response = await fetch('contact-form.php', {
+                        method: 'POST',
+                        headers: {
+                            'Content-Type': 'application/json'
+                        },
+                        body: JSON.stringify(cleanData)
+                    });
+
+                    const result = await response.json();
+                    if (!response.ok || !result.success) {
+                        throw new Error(result.message || 'Unable to send your enquiry right now.');
+                    }
+
+                    setStatus({ variant: 'success', text: result.message || "Your enquiry was sent successfully! We'll contact you soon." });
+                    setShowPopup(true);
+                    setFormData({ name: '', email: '', phone: '', date: '', service: 'Wedding Photography', message: '', honeypot: '' });
+                } catch (error) {
+                    setStatus({ variant: 'error', text: error.message || 'Failed to send enquiry. Please try again later.' });
+                    setShowPopup(true);
+                } finally {
+                    setIsSubmitting(false);
+                }
+            };
+
+            return (
+                <footer id="contact" className="min-h-screen bg-brand-black relative z-20 flex flex-col items-center justify-center px-4 py-20 md:p-6">
+                    <div className="w-full max-w-6xl grid md:grid-cols-2 gap-10 md:gap-20 my-auto">
+                        <div className="flex flex-col justify-center">
+                            <span className="text-brand-gold text-xs font-bold uppercase tracking-[0.25em] mb-4">Book Your Shoot</span>
+                            <h2 className="font-display text-4xl sm:text-5xl md:text-7xl text-white mb-8">Let's Plan Your<br />Next Story.</h2>
+                            <p className="text-gray-400 text-sm leading-relaxed mb-8">Share your date, budget, and event type and we’ll help you move from idea to booking with clear guidance.</p>
+                            <div className="space-y-8 font-sans text-sm">
+                                <div>
+                                    <label className="text-[10px] uppercase tracking-widest text-gray-500 block mb-1">Phone</label>
+                                    <a href="tel:+919573357883" className="text-white text-xl hover:text-brand-gold transition-colors">+91 95733 57883</a>
+                                </div>
+                                <div className="opacity-0 hidden"></div>
+                                <div>
+                                    <label className="text-[10px] uppercase tracking-widest text-gray-500 block mb-1">Email</label>
+                                    <a href="mailto:contact@bjmediaworks.in" className="text-white text-xl hover:text-brand-gold transition-colors">contact@bjmediaworks.in</a>
+                                </div>
+                                <div>
+                                    <label className="text-[10px] uppercase tracking-widest text-gray-500 block mb-1">Studio</label>
+                                    <p className="text-white text-xl">Warangal • Hyderabad</p>
+                                </div>
+                            </div>
+
+                            <div className="flex gap-6 mt-12 text-gray-400">
+                                <a href="https://www.instagram.com/bj_media_works_/" target="_blank" rel="noopener noreferrer" className="hover:text-brand-gold text-xl"><i className="fa-brands fa-instagram"></i></a>
+                                <a href="https://www.youtube.com/@BJMEDIAWORKS11" target="_blank" rel="noopener noreferrer" className="hover:text-brand-gold text-xl"><i className="fa-brands fa-youtube"></i></a>
+                            </div>
+                        </div>
+
+                        <div className="bg-zinc-900/30 border border-white/5 backdrop-blur-sm p-6 md:p-10 rounded-2xl hover-target">
+                            <form onSubmit={handleSubmit} className="space-y-6">
+                                {/* Honeypot Field - Hidden for users, visible to bots */}
+                                <input
+                                    type="text"
+                                    name="honeypot"
+                                    style={{ display: 'none' }}
+                                    tabIndex="-1"
+                                    autoComplete="off"
+                                    value={formData.honeypot}
+                                    onChange={handleChange}
+                                />
+
+                                <div className="grid grid-cols-2 gap-6">
+                                    <div className="flex flex-col">
+                                        <label className="text-[10px] uppercase tracking-widest text-gray-500 mb-2">Name</label>
+                                        <input
+                                            type="text"
+                                            name="name"
+                                            value={formData.name}
+                                            onChange={handleChange}
+                                            required
+                                            className="bg-transparent border-b border-white/20 py-2 text-white focus:border-brand-gold outline-none transition-colors"
+                                            placeholder="Enter your full name"
+                                        />
+                                    </div>
+                                    <div className="flex flex-col">
+                                        <label className="text-[10px] uppercase tracking-widest text-gray-500 mb-2">Email</label>
+                                        <input
+                                            type="email"
+                                            name="email"
+                                            value={formData.email}
+                                            onChange={handleChange}
+                                            required
+                                            className="bg-transparent border-b border-white/20 py-2 text-white focus:border-brand-gold outline-none transition-colors"
+                                            placeholder="you@example.com"
+                                        />
+                                    </div>
+                                </div>
+                                <div className="flex flex-col">
+                                    <label className="text-[10px] uppercase tracking-widest text-gray-500 mb-2">Phone number</label>
+                                    <input
+                                        type="tel"
+                                        name="phone"
+                                        value={formData.phone}
+                                        onChange={handleChange}
+                                        required
+                                        inputMode="numeric"
+                                        pattern="[0-9]{10}"
+                                        maxLength="10"
+                                        autoComplete="tel"
+                                        className="bg-transparent border-b border-white/20 py-2 text-white focus:border-brand-gold outline-none transition-colors"
+                                        placeholder="10-digit phone number"
+                                    />
+                                </div>
+                                <div className="grid grid-cols-2 gap-6">
+                                    <div className="flex flex-col">
+                                        <label className="text-[10px] uppercase tracking-widest text-gray-500 mb-2">Date</label>
+                                        <input
+                                            type="date"
+                                            name="date"
+                                            value={formData.date}
+                                            onChange={handleChange}
+                                            required
+                                            className="bg-transparent border-b border-white/20 py-2 text-white focus:border-brand-gold outline-none transition-colors"
+                                        />
+                                    </div>
+                                    <div className="flex flex-col">
+                                        <label className="text-[10px] uppercase tracking-widest text-gray-500 mb-2">Service</label>
+                                        <select
+                                            name="service"
+                                            value={formData.service}
+                                            onChange={handleChange}
+                                            className="bg-transparent border-b border-white/20 py-2 text-white focus:border-brand-gold outline-none transition-colors [&>option]:text-black"
+                                        >
+                                            <option>Wedding Photography</option>
+                                            <option>Wedding Film</option>
+                                            <option>Corporate Photography</option>
+                                            <option>Birthday / Baby Shoot</option>
+                                            <option>Product / Real Estate</option>
+                                        </select>
+                                    </div>
+                                </div>
+                                <div className="flex flex-col">
+                                    <label className="text-[10px] uppercase tracking-widest text-gray-500 mb-2">Message</label>
+                                    <textarea
+                                        rows="5"
+                                        name="message"
+                                        value={formData.message}
+                                        onChange={handleChange}
+                                        required
+                                        className="bg-transparent border-b border-white/20 py-2 text-white focus:border-brand-gold outline-none transition-colors"
+                                        placeholder="Tell us about your event, date, and any special requests."
+                                    ></textarea>
+                                </div>
+
+                                {showPopup && status.text && (
+                                    <div className={`rounded-2xl p-4 border ${status.variant === 'success' ? 'bg-emerald-500/10 border-emerald-400 text-emerald-100' : 'bg-rose-500/10 border-rose-400 text-rose-100'}`}>
+                                        <div className="flex items-start justify-between gap-4">
+                                            <div>
+                                                <p className="text-sm font-semibold uppercase tracking-[0.2em] mb-2">{status.variant === 'success' ? 'Success' : 'Attention'}</p>
+                                                <p className="text-sm leading-relaxed">{status.text}</p>
+                                            </div>
+                                            <button type="button" onClick={() => setShowPopup(false)} className="text-xs uppercase tracking-[0.2em] text-white/70 hover:text-white">Close</button>
+                                        </div>
+                                    </div>
+                                )}
+
+                                <button
+                                    disabled={isSubmitting}
+                                    className={`w-full bg-brand-gold text-black font-bold uppercase tracking-[0.2em] py-4 mt-4 transition-colors ${isSubmitting ? 'opacity-50 cursor-not-allowed' : 'hover:bg-white'}`}
+                                >
+                                    {isSubmitting ? 'Sending...' : 'Send Enquiry'}
+                                </button>
+                            </form>
+                        </div>
+                    </div>
+                    {/* Copyright & Credits */}
+                    <div className="w-full max-w-6xl mt-16 pt-8 border-t border-white/5 flex flex-col md:flex-row justify-between items-center text-[10px] uppercase tracking-widest text-gray-500 font-sans gap-4 text-center md:text-left">
+                        <p>&copy; {new Date().getFullYear()} BJ Media Works. All rights reserved.</p>
+                        <div className="flex flex-col sm:flex-row gap-2 sm:gap-4 items-center">
+                            <a href="privacy-policy.html" className="hover:text-brand-gold transition-colors">Privacy & Refund Policy</a>
+                            <span className="hidden sm:inline">|</span>
+                            <p>Developed by <a href="#" className="text-brand-gold hover:text-white transition-colors">Vishal Marati</a></p>
+                        </div>
+                    </div>
+                </footer>
+            );
+        };
+
+        const FloatingWhatsApp = () => (
+            <a
+                href="https://wa.me/919573357883"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="fixed right-6 bottom-6 w-14 h-14 bg-green-500 rounded-full flex items-center justify-center text-white shadow-lg shadow-green-900/50 hover:scale-110 transition-transform z-50 hover-target"
+            >
+                <i className="fa-brands fa-whatsapp text-2xl"></i>
+            </a>
+        );
+
+        const MobileMenu = ({ isOpen, setIsOpen }) => {
+            const menuVariants = {
+                closed: {
+                    x: "100%",
+                    transition: {
+                        type: "tween",
+                        ease: [0.76, 0, 0.24, 1], // Custom easing for smooth close
+                        duration: 0.5
+                    }
+                },
+                open: {
+                    x: "0%",
+                    transition: {
+                        type: "tween",
+                        ease: [0.76, 0, 0.24, 1], // Custom easing for smooth open
+                        duration: 0.5
+                    }
+                }
+            };
+
+            const linkVariants = {
+                closed: { x: 50, opacity: 0 },
+                open: (i) => ({
+                    x: 0,
+                    opacity: 1,
+                    transition: {
+                        delay: 0.2 + (i * 0.1),
+                        duration: 0.4,
+                        ease: "easeOut"
+                    }
+                })
+            };
+
+            const links = [
+                { name: "Home", href: "index.html" },
+                { name: "Services", href: "index.html#services" },
+                { name: "Our Team", href: "our-team.html" },
+                { name: "Pricing", href: "index.html#pricing" },
+                { name: "Portfolio", href: "index.html#gallery" },
+                { name: "Contact", href: "index.html#contact" }
+            ];
+
+            return (
+                <AnimatePresence>
+                    {isOpen && (
+                        <motion.div
+                            initial="closed"
+                            animate="open"
+                            exit="closed"
+                            variants={menuVariants}
+                            className="fixed inset-0 bg-brand-black z-[200] flex flex-col justify-center items-center pointer-events-auto"
+                        >
+                            {/* Close Button */}
+                            <button
+                                onClick={() => setIsOpen(false)}
+                                className="absolute top-8 right-8 text-white p-2 hover:text-brand-gold transition-colors"
+                            >
+                                <i className="fa-solid fa-xmark text-3xl"></i>
+                            </button>
+
+                            <nav className="flex flex-col gap-8 text-center">
+                                {links.map((link, i) => (
+                                    <motion.a
+                                        key={i}
+                                        custom={i}
+                                        variants={linkVariants}
+                                        href={link.href}
+                                        onClick={() => setIsOpen(false)}
+                                        className="font-display text-4xl text-white hover:text-brand-gold transition-colors italic"
+                                    >
+                                        {link.name}
+                                    </motion.a>
+                                ))}
+                            </nav>
+
+                            <motion.div
+                                initial={{ opacity: 0 }}
+                                animate={{ opacity: 1, transition: { delay: 0.6 } }}
+                                className="absolute bottom-12 text-center"
+                            >
+                                <div className="text-brand-gold text-xs font-bold uppercase tracking-[0.25em] mb-2">Follow Us</div>
+                                <div className="flex gap-6 text-gray-400 justify-center">
+                                    <a href="https://www.instagram.com/bj_media_works_/" target="_blank" rel="noopener noreferrer" className="hover:text-brand-gold text-xl"><i className="fa-brands fa-instagram"></i></a>
+                                    <a href="https://www.youtube.com/@BJMEDIAWORKS11" target="_blank" rel="noopener noreferrer" className="hover:text-brand-gold text-xl"><i className="fa-brands fa-youtube"></i></a>
+                                </div>
+                            </motion.div>
+                        </motion.div>
+                    )}
+                </AnimatePresence>
+            );
+        };
+
+        const App = () => {
+            // Main Scroll for Background Color
+            const { scrollYProgress } = useScroll();
+            const backgroundColor = useTransform(
+                scrollYProgress,
+                [0, 0.2, 0.5, 0.8, 1],
+                ["#050505", "#0f0f0f", "#0a0f14", "#1a1a1a", "#000000"]
+            );
+
+            useEffect(() => {
+                const lenis = new Lenis({
+                    duration: 1.5,
+                    easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)),
+                    smooth: true,
+                });
+
+                // Handle initial hash navigation (e.g. from external "Book Now" links)
+                if (window.location.hash) {
+                    setTimeout(() => {
+                        const target = document.querySelector(window.location.hash);
+                        if (target) {
+                            lenis.scrollTo(target);
+                        }
+                    }, 500); // 500ms delay to ensure React has rendered the DOM
+                }
+
+                function raf(time) {
+                    lenis.raf(time);
+                    requestAnimationFrame(raf);
+                }
+                requestAnimationFrame(raf);
+                return () => lenis.destroy();
+            }, []);
+
+            const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
+
+            return (
+                <motion.div style={{ backgroundColor }} className="relative min-h-screen">
+                    <div className="fixed inset-0 pointer-events-none z-[50] bg-grain opacity-40 mix-blend-overlay"></div>
+                    <CustomCursor />
+                    <FloatingWhatsApp />
+                    <MobileMenu isOpen={isMobileMenuOpen} setIsOpen={setIsMobileMenuOpen} />
+
+                    <nav className="fixed top-0 left-0 w-full p-4 md:p-6 flex justify-between items-center z-[100] text-white pointer-events-none transition-all duration-300 backdrop-blur-md bg-black/60 border-b border-white/5">
+                        <div className="flex items-center gap-3 pointer-events-auto">
+                            <img src="logo.png" alt="BJ" className="h-8 md:h-10 opacity-90" />
+                            <div className="flex flex-col">
+                                <span className="font-display font-bold text-xs md:text-sm uppercase tracking-wider">BJ Media Works</span>
+                            </div>
+                        </div>
+                        {/* Desktop Menu */}
+                        <div className="hidden md:flex gap-8 font-sans text-xs tracking-[0.2em] font-medium pointer-events-auto">
+                            <a href="index.html" className="hover:text-brand-gold transition-colors hover-target">HOME</a>
+                            <a href="index.html#services" className="hover:text-brand-gold transition-colors hover-target">SERVICES</a>
+                            <a href="our-team.html" className="hover:text-brand-gold transition-colors hover-target">OUR TEAM</a>
+                            <a href="index.html#pricing" className="hover:text-brand-gold transition-colors hover-target">PRICING</a>
+                            <a href="index.html#gallery" className="hover:text-brand-gold transition-colors hover-target">PORTFOLIO</a>
+                            <a href="index.html#contact" className="hover:text-brand-gold transition-colors hover-target">CONTACT</a>
+                        </div>
+                        {/* Mobile Hamburger */}
+                        <button
+                            className="md:hidden text-white pointer-events-auto p-2"
+                            onClick={() => setIsMobileMenuOpen(true)}
+                        >
+                            <i className="fa-solid fa-bars text-2xl"></i>
+                        </button>
+                    </nav>
+
+                    <main className="relative pt-24">
+                        <section id="home" className="hero-bg min-h-[88vh] bg-cover bg-center px-6 py-20 sm:px-10 lg:px-16">
+                            <div className="mx-auto flex min-h-[76vh] max-w-6xl flex-col justify-center gap-10 text-white">
+                                <div className="max-w-3xl">
+                                    <p className="eyebrow mb-5">Warangal · Hyderabad · Telangana</p>
+                                    <h1 className="font-display text-4xl font-bold leading-tight tracking-tight text-white sm:text-6xl lg:text-7xl">
+                                        Wedding photography that feels cinematic, timeless, and truly yours.
+                                    </h1>
+                                    <p className="mt-8 max-w-2xl text-lg leading-8 text-slate-200 sm:text-xl">
+                                        BJ Media Works captures every ritual, candid moment, and celebration with premium storytelling for Telangana couples.
+                                    </p>
+                                </div>
+
+                                <div className="grid gap-4 sm:max-w-2xl sm:grid-cols-2">
+                                    <a href="https://wa.me/919573357883?text=Hi%20BJ%20Media%20Works%2C%20I%20need%20wedding%20photography%20details." className="inline-flex items-center justify-center rounded-full bg-brand-gold px-7 py-4 text-sm font-semibold uppercase tracking-[0.2em] text-black shadow-xl transition hover:bg-white">Check Availability</a>
+                                    <a href="tel:+919573357883" className="inline-flex items-center justify-center rounded-full border border-white/15 bg-white/5 px-7 py-4 text-sm font-semibold uppercase tracking-[0.2em] text-white transition hover:border-brand-gold hover:text-brand-gold">Call +91 95733 57883</a>
+                                </div>
+
+                                <div className="grid gap-4 sm:grid-cols-3">
+                                    <div className="rounded-3xl bg-black/60 p-6 text-center backdrop-blur-md border border-white/10">
+                                        <span className="block text-3xl font-bold text-brand-gold">4.9/5</span>
+                                        <p className="mt-3 text-sm text-slate-300">Wedding client satisfaction</p>
+                                    </div>
+                                    <div className="rounded-3xl bg-black/60 p-6 text-center backdrop-blur-md border border-white/10">
+                                        <span className="block text-3xl font-bold text-brand-gold">1.5K+</span>
+                                        <p className="mt-3 text-sm text-slate-300">Weddings captured across Telangana</p>
+                                    </div>
+                                    <div className="rounded-3xl bg-black/60 p-6 text-center backdrop-blur-md border border-white/10">
+                                        <span className="block text-3xl font-bold text-brand-gold">Free</span>
+                                        <p className="mt-3 text-sm text-slate-300">Consultation & premium planning support</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </section>
+
+                        <section id="services" className="bg-[#080808] px-6 py-20 sm:px-10 lg:px-16">
+                            <div className="mx-auto max-w-6xl">
+                                <div className="mb-12 text-center">
+                                    <p className="eyebrow">Wedding Packages</p>
+                                    <h2 className="text-4xl font-display font-bold leading-tight text-white sm:text-5xl">Packages for every wedding day and budget.</h2>
+                                    <p className="mx-auto mt-4 max-w-3xl text-base leading-8 text-slate-300 sm:text-lg">
+                                        Choose from elegant photography-only coverage to full cinematic wedding films, albums, and complete celebration storytelling.
+                                    </p>
+                                </div>
+
+                                <div className="grid gap-6 lg:grid-cols-3">
+                                    <article className="rounded-[2rem] border border-white/10 bg-black/70 p-8 glass-panel">
+                                        <span className="eyebrow">Essential</span>
+                                        <h3 className="mt-4 text-3xl font-semibold text-white">Day Coverage</h3>
+                                        <ul className="mt-5 space-y-3 text-sm text-slate-300">
+                                            <li>8 hours coverage</li>
+                                            <li>2 photographers</li>
+                                            <li>100+ edited images</li>
+                                            <li>Highlight reel</li>
+                                        </ul>
+                                        <div className="mt-8">
+                                            <a href="https://wa.me/919573357883?text=Hi%20BJ%20Media%20Works%2C%20I%20want%20the%20Essential%20Wedding%20Package." className="inline-flex rounded-full bg-brand-gold px-5 py-3 text-sm font-semibold uppercase tracking-[0.2em] text-black transition hover:bg-white">Book Package</a>
+                                        </div>
+                                    </article>
+                                    <article className="rounded-[2rem] border border-white/10 bg-black/70 p-8 glass-panel">
+                                        <span className="eyebrow">Signature</span>
+                                        <h3 className="mt-4 text-3xl font-semibold text-white">Cinematic</h3>
+                                        <ul className="mt-5 space-y-3 text-sm text-slate-300">
+                                            <li>12 hours coverage</li>
+                                            <li>3 photographers + film crew</li>
+                                            <li>Story film + teaser</li>
+                                            <li>Custom wedding album</li>
+                                        </ul>
+                                        <div className="mt-8">
+                                            <a href="https://wa.me/919573357883?text=Hi%20BJ%20Media%20Works%2C%20I%20want%20the%20Signature%20Wedding%20Package." className="inline-flex rounded-full bg-brand-gold px-5 py-3 text-sm font-semibold uppercase tracking-[0.2em] text-black transition hover:bg-white">Request Quote</a>
+                                        </div>
+                                    </article>
+                                    <article className="rounded-[2rem] border border-white/10 bg-black/70 p-8 glass-panel">
+                                        <span className="eyebrow">Elite</span>
+                                        <h3 className="mt-4 text-3xl font-semibold text-white">Luxury wedding cinematic</h3>
+                                        <ul className="mt-5 space-y-3 text-sm text-slate-300">
+                                            <li>Multi-day coverage</li>
+                                            <li>Drone + editorial portraits</li>
+                                            <li>Full wedding film suite</li>
+                                            <li>Priority delivery</li>
+                                        </ul>
+                                        <div className="mt-8">
+                                            <a href="https://wa.me/919573357883?text=Hi%20BJ%20Media%20Works%2C%20I%20want%20the%20Elite%20Wedding%20Package." className="inline-flex rounded-full bg-brand-gold px-5 py-3 text-sm font-semibold uppercase tracking-[0.2em] text-black transition hover:bg-white">Talk to Us</a>
+                                        </div>
+                                    </article>
+                                </div>
+                            </div>
+                        </section>
+
+                        <section id="gallery" className="bg-black px-6 py-20 sm:px-10 lg:px-16">
+                            <div className="mx-auto max-w-6xl">
+                                <div className="mb-12 text-center">
+                                    <p className="eyebrow">Portfolio highlights</p>
+                                    <h2 className="text-4xl font-display font-bold leading-tight text-white sm:text-5xl">A selection of wedding moments we love.</h2>
+                                </div>
+                                <div className="grid gap-4 sm:grid-cols-2 xl:grid-cols-3">
+                                    <div className="aspect-[4/5] overflow-hidden rounded-[2rem] bg-slate-900 shadow-xl">
+                                        <img src="https://res.cloudinary.com/blinu40t/image/upload/v1785248738/wedding_i1g3rn.jpg" alt="Wedding photography example" className="h-full w-full object-cover transition duration-500 hover:scale-105" />
+                                    </div>
+                                    <div className="aspect-[4/5] overflow-hidden rounded-[2rem] bg-slate-900 shadow-xl">
+                                        <img src="https://res.cloudinary.com/blinu40t/image/upload/v1785323196/weddingphotographer-bj-media-coupleshot-3_15_452712-168993631456069_oya7q9.jpg" alt="Couple portrait" className="h-full w-full object-cover transition duration-500 hover:scale-105" />
+                                    </div>
+                                    <div className="aspect-[4/5] overflow-hidden rounded-[2rem] bg-slate-900 shadow-xl">
+                                        <img src="https://res.cloudinary.com/blinu40t/image/upload/v1785324330/Screenshot_2026-07-29_165510_eesonb.png" alt="Wedding celebration" className="h-full w-full object-cover transition duration-500 hover:scale-105" />
+                                    </div>
+                                </div>
+                            </div>
+                        </section>
+
+                        <section id="pricing" className="bg-[#080808] px-6 py-20 sm:px-10 lg:px-16">
+                            <div className="mx-auto max-w-6xl">
+                                <div className="mb-12 text-center">
+                                    <p className="eyebrow">Trusted Wedding Teams</p>
+                                    <h2 className="text-4xl font-display font-bold leading-tight text-white sm:text-5xl">Fast lead response, premium delivery, and wedding coverage that feels effortless.</h2>
+                                    <p className="mx-auto mt-4 max-w-3xl text-base leading-8 text-slate-300 sm:text-lg">
+                                        Get a personalized quote, venue planning support, and timeline guidance tailored to Hyderabad and Warangal weddings.
+                                    </p>
+                                </div>
+                                <div className="grid gap-6 lg:grid-cols-3">
+                                    <div className="rounded-[2rem] border border-white/10 bg-black/70 p-8 glass-panel">
+                                        <span className="text-sm uppercase tracking-[0.2em] text-brand-gold">Starting From</span>
+                                        <h3 className="mt-4 text-3xl font-semibold text-white">₹45,000</h3>
+                                        <p className="mt-3 text-sm text-slate-300">Photography + highlight reel, ideal for classic weddings and intimate celebrations.</p>
+                                    </div>
+                                    <div className="rounded-[2rem] border border-white/10 bg-black/70 p-8 glass-panel">
+                                        <span className="text-sm uppercase tracking-[0.2em] text-brand-gold">Popular</span>
+                                        <h3 className="mt-4 text-3xl font-semibold text-white">₹65,000</h3>
+                                        <p className="mt-3 text-sm text-slate-300">Cinematic coverage with film crew, editorial portraits, and premium album delivery.</p>
+                                    </div>
+                                    <div className="rounded-[2rem] border border-white/10 bg-black/70 p-8 glass-panel">
+                                        <span className="text-sm uppercase tracking-[0.2em] text-brand-gold">Elite</span>
+                                        <h3 className="mt-4 text-3xl font-semibold text-white">Custom Pricing</h3>
+                                        <p className="mt-3 text-sm text-slate-300">Fully bespoke wedding films, drone coverage, multi-day storytelling, and luxury deliverables.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </section>
+                    </main>
+
+                    <ContactFooter />
+
+                </motion.div>
+            );
+        };
+
+        const ScrollyCanvasWrapper = () => {
+            const ref = useRef(null);
+            const { scrollY } = useScroll();
+            const [h, setH] = useState(0);
+            useEffect(() => setH(window.innerHeight * 3.5), []);
+            const progress = useTransform(scrollY, [0, h], [0, 1]);
+
+            return (
+                <div ref={ref} className="h-full w-full">
+                    <ScrollyCanvas scrollYProgress={progress} />
+                </div>
+            );
+        }
+
+        const root = ReactDOM.createRoot(document.getElementById('root'));
+        root.render(<App />);
+    </script>
+</body>
+
+</html>
